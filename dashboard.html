@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+  <head>
+    <!-- Meta Tags -->
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Overview of your listings, views, leads and tours.">
+    <meta name="keywords" content="dashboard, admin panel, user dashboard, analytics, real estate, real estate template, property, html template, tailwind css, dreamwell">
+    <meta name="author" content="Laralink">
+    <!-- Site Title -->
+    <title>Dashboard | Dreamwell – Real Estate Agency & Property Listing Tailwind CSS Template | Laralink</title>
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/icons/favicon.svg">
+    <!-- Preload fonts -->
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/golos-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- Tailwind Generated CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Theme and direction before the first paint -->
+    <script src="assets/js/theme.js"></script>
+  </head>
+  <body>
+    <!-- Start Preloader -->
+    <div class="cs_preloader not-print:flex items-center justify-center">
+      <div class="cs_preloader_in flex items-center justify-center rounded-[50%]">
+        <span class="flex items-center justify-center bg-surface text-accent">
+          <img src="assets/img/icons/preloader_icon.svg" alt="Dreamwell logo" width="50" height="50">
+        </span>
+      </div>
+    </div>
+    <!-- End Preloader -->
+    <!-- Start Dashboard -->
+    <div class="cs_dash">
+      <aside class="cs_dash_sidebar" aria-label="Dashboard navigation">
+        <a href="index.html" class="cs_dash_logo" aria-label="Back to Dreamwell home"><img src="assets/img/logo.svg" alt="Dreamwell"></a>
+        <button type="button" class="cs_dash_close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+        <p class="cs_dash_label">Main</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard.html" class="active" aria-current="page"><i class="fa-solid fa-chart-pie"></i>Overview</a></li>
+          <li><a href="dashboard-properties.html"><i class="fa-solid fa-building"></i>My Properties<span class="cs_dash_badge">12</span></a></li>
+          <li><a href="dashboard-add-property.html"><i class="fa-solid fa-circle-plus"></i>Add Property</a></li>
+          <li><a href="dashboard-messages.html"><i class="fa-solid fa-comments"></i>Messages<span class="cs_dash_badge">3</span></a></li>
+          <li><a href="dashboard-favorites.html"><i class="fa-solid fa-heart"></i>Favourites</a></li>
+          <li><a href="dashboard-reviews.html"><i class="fa-solid fa-star"></i>Reviews</a></li>
+        </ul>
+        <p class="cs_dash_label">Agents</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard-agents.html"><i class="fa-solid fa-user-tie"></i>All Agents<span class="cs_dash_badge">8</span></a></li>
+          <li><a href="dashboard-add-agent.html"><i class="fa-solid fa-user-plus"></i>Add Agent</a></li>
+        </ul>
+        <p class="cs_dash_label">Blog</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard-posts.html"><i class="fa-solid fa-newspaper"></i>Blog Posts<span class="cs_dash_badge">8</span></a></li>
+          <li><a href="dashboard-add-post.html"><i class="fa-solid fa-pen-nib"></i>Add Post</a></li>
+        </ul>
+        <p class="cs_dash_label">Account</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard-packages.html"><i class="fa-solid fa-credit-card"></i>Plan & Billing</a></li>
+          <li><a href="dashboard-profile.html"><i class="fa-solid fa-user-gear"></i>Profile Settings</a></li>
+          <li><a href="index.html"><i class="fa-solid fa-arrow-up-right-from-square"></i>Back to Website</a></li>
+          <li><a href="login.html"><i class="fa-solid fa-right-from-bracket"></i>Log Out</a></li>
+        </ul>
+        <div class="cs_dash_upgrade">
+          <b>Professional plan</b>
+          <span class="text-14">12 of 25 listings used</span>
+          <div class="cs_usage_track mt-8 mb-16"><span class="w-[48%]"></span></div>
+          <a href="pricing.html" class="cs_btn cs_style_1 not-hover:bg-accent not-hover:text-white font-medium rounded-7 w-full"><span class="cs_btn_text">Upgrade Plan</span></a>
+        </div>
+      </aside>
+      <div class="cs_dash_overlay"></div>
+      <div class="cs_dash_main">
+        <header class="cs_dash_topbar">
+          <button type="button" class="cs_dash_toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+          <h1 class="cs_dash_title font-semibold">Welcome back, Amanda</h1>
+          <form class="cs_dash_search" role="search" action="dashboard-properties.html">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" placeholder="Search listings, leads…" aria-label="Search dashboard">
+          </form>
+          <div class="cs_dash_actions">
+            <button type="button" class="cs_theme_toggle" aria-label="Switch to dark mode" aria-pressed="false"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+            <a href="dashboard-add-property.html" class="cs_btn cs_style_1 not-hover:bg-accent not-hover:text-white font-medium rounded-7 cs_hide_sm"><span class="cs_btn_icon"><i class="fa-solid fa-plus"></i></span><span class="cs_btn_text">Add Property</span></a>
+            <div class="cs_dropdown">
+              <button type="button" class="cs_icon_btn" data-dropdown aria-label="Notifications"><i class="fa-regular fa-bell"></i><span class="cs_dot"></span></button>
+              <div class="cs_dropdown_menu">
+                <div class="cs_dropdown_head">Notifications <a href="#" class="text-14 p-0 text-chart">Mark all read</a></div>
+                <a href="dashboard-messages.html"><i class="fa-solid fa-comment"></i><span>New message from Sophia<small>“Is the villa still available?” · 5 min ago</small></span></a>
+                <a href="dashboard-properties.html"><i class="fa-solid fa-circle-check"></i><span>Listing approved<small>Riverside Loft Studio is now live · 1 h ago</small></span></a>
+                <a href="dashboard-reviews.html"><i class="fa-solid fa-star"></i><span>New 5-star review<small>Marcus reviewed Beach View Villa · 3 h ago</small></span></a>
+              </div>
+            </div>
+            <div class="cs_dropdown">
+              <button type="button" class="cs_user_btn" data-dropdown aria-label="Account menu"><img src="assets/img/team_1.jpg" alt="Amanda Jones"><span class="cs_user_status" aria-hidden="true"></span></button>
+              <div class="cs_dropdown_menu cs_small cs_user_menu">
+                <div class="cs_user_menu_head">
+                  <img src="assets/img/team_1.jpg" alt="">
+                  <div><b>Amanda Jones</b><small>Senior Listing Agent</small></div>
+                </div>
+                <a href="dashboard-profile.html"><i class="fa-solid fa-user"></i>My Profile</a>
+                <a href="dashboard-packages.html"><i class="fa-solid fa-credit-card"></i>Billing</a>
+                <a href="agent-details.html"><i class="fa-solid fa-eye"></i>Public Profile</a>
+                <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i>Log Out</a>
+              </div>
+            </div>
+          </div>
+        </header>
+        <main class="cs_dash_content">
+          <div class="flex flex-wrap -mx-12 gap-y-24 mb-24">
+            <div class="w-full max-w-full shrink-0 px-12 xl:flex-none xl:w-1/4 sm:flex-none sm:w-1/2">
+              <div class="cs_dash_card h-full flex flex-col gap-14">
+                <div class="flex items-center justify-between"><span class="w-48 h-48 rounded-14 grid place-items-center text-[20px] text-chart bg-chart-fill"><i class="fa-solid fa-building"></i></span><span class="cs_up inline-flex items-center gap-4 p-[3px_9px] rounded-20 text-[13px] font-semibold text-heading bg-light-gray rtl:[direction:ltr] rtl:[unicode-bidi:isolate]"><i class="fa-solid fa-arrow-up text-[11px] text-good"></i>2 this month</span></div>
+                <div><div class="font-heading text-[34px] font-semibold text-heading leading-none rtl:[direction:ltr] rtl:[unicode-bidi:isolate]">12</div><span>Active listings</span></div>
+              </div>
+            </div>
+            <div class="w-full max-w-full shrink-0 px-12 xl:flex-none xl:w-1/4 sm:flex-none sm:w-1/2">
+              <div class="cs_dash_card h-full flex flex-col gap-14">
+                <div class="flex items-center justify-between"><span class="w-48 h-48 rounded-14 grid place-items-center text-[20px] text-chart bg-chart-fill"><i class="fa-solid fa-eye"></i></span><span class="cs_up inline-flex items-center gap-4 p-[3px_9px] rounded-20 text-[13px] font-semibold text-heading bg-light-gray rtl:[direction:ltr] rtl:[unicode-bidi:isolate]"><i class="fa-solid fa-arrow-up text-[11px] text-good"></i>18%</span></div>
+                <div><div class="font-heading text-[34px] font-semibold text-heading leading-none rtl:[direction:ltr] rtl:[unicode-bidi:isolate]">24.8k</div><span>Listing views</span></div>
+              </div>
+            </div>
+            <div class="w-full max-w-full shrink-0 px-12 xl:flex-none xl:w-1/4 sm:flex-none sm:w-1/2">
+              <div class="cs_dash_card h-full flex flex-col gap-14">
+                <div class="flex items-center justify-between"><span class="w-48 h-48 rounded-14 grid place-items-center text-[20px] text-chart bg-chart-fill"><i class="fa-solid fa-user-plus"></i></span><span class="cs_up inline-flex items-center gap-4 p-[3px_9px] rounded-20 text-[13px] font-semibold text-heading bg-light-gray rtl:[direction:ltr] rtl:[unicode-bidi:isolate]"><i class="fa-solid fa-arrow-up text-[11px] text-good"></i>9%</span></div>
+                <div><div class="font-heading text-[34px] font-semibold text-heading leading-none rtl:[direction:ltr] rtl:[unicode-bidi:isolate]">146</div><span>New leads</span></div>
+              </div>
+            </div>
+            <div class="w-full max-w-full shrink-0 px-12 xl:flex-none xl:w-1/4 sm:flex-none sm:w-1/2">
+              <div class="cs_dash_card h-full flex flex-col gap-14">
+                <div class="flex items-center justify-between"><span class="w-48 h-48 rounded-14 grid place-items-center text-[20px] text-chart bg-chart-fill"><i class="fa-solid fa-calendar-check"></i></span><span class="cs_down inline-flex items-center gap-4 p-[3px_9px] rounded-20 text-[13px] font-semibold text-heading bg-light-gray rtl:[direction:ltr] rtl:[unicode-bidi:isolate]"><i class="fa-solid fa-arrow-down text-critical text-[11px]"></i>4%</span></div>
+                <div><div class="font-heading text-[34px] font-semibold text-heading leading-none rtl:[direction:ltr] rtl:[unicode-bidi:isolate]">23</div><span>Tours booked</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-wrap -mx-12 gap-y-24 mb-24">
+            <div class="w-full max-w-full shrink-0 px-12 xl:flex-none xl:w-2/3">
+              <div class="cs_dash_card h-full">
+                <div class="cs_dash_card_head">
+                  <div><h2 class="font-semibold">Property views</h2><span class="text-14">Last 12 months, all listings</span></div>
+                  <button type="button" class="cs_table_view_toggle">Show table</button>
+                </div>
+                <div class="cs_chart" data-line-chart data-name="Views" data-values="1240,1580,1420,1960,2280,2140,2610,2890,2470,3120,3380,3650" data-labels="Dec,Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov"></div>
+              </div>
+            </div>
+            <div class="w-full max-w-full shrink-0 px-12 xl:flex-none xl:w-1/3">
+              <div class="cs_dash_card h-full">
+                <div class="cs_dash_card_head"><div><h2 class="font-semibold">Lead sources</h2><span class="text-14">146 leads this month</span></div></div>
+                <ul class="cs_hbars">
+                  <li title="Website search: 58 leads"><div class="flex justify-between gap-10 mb-8 text-[14px] text-heading"><span>Website search</span><b class="font-semibold">58</b></div><div class="h-10 rounded-4 bg-light-gray"><span class="cs_hbar_fill" data-value="58" data-max="58" style="width:0"></span></div></li>
+                  <li title="Agent profile: 39 leads"><div class="flex justify-between gap-10 mb-8 text-[14px] text-heading"><span>Agent profile</span><b class="font-semibold">39</b></div><div class="h-10 rounded-4 bg-light-gray"><span class="cs_hbar_fill" data-value="39" data-max="58" style="width:0"></span></div></li>
+                  <li title="Map search: 27 leads"><div class="flex justify-between gap-10 mb-8 text-[14px] text-heading"><span>Map search</span><b class="font-semibold">27</b></div><div class="h-10 rounded-4 bg-light-gray"><span class="cs_hbar_fill" data-value="27" data-max="58" style="width:0"></span></div></li>
+                  <li title="Email alerts: 14 leads"><div class="flex justify-between gap-10 mb-8 text-[14px] text-heading"><span>Email alerts</span><b class="font-semibold">14</b></div><div class="h-10 rounded-4 bg-light-gray"><span class="cs_hbar_fill" data-value="14" data-max="58" style="width:0"></span></div></li>
+                  <li title="Social media: 8 leads"><div class="flex justify-between gap-10 mb-8 text-[14px] text-heading"><span>Social media</span><b class="font-semibold">8</b></div><div class="h-10 rounded-4 bg-light-gray"><span class="cs_hbar_fill" data-value="8" data-max="58" style="width:0"></span></div></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-wrap -mx-12 gap-y-24">
+            <div class="w-full max-w-full shrink-0 px-12 xl:flex-none xl:w-2/3">
+              <div class="cs_dash_card h-full">
+                <div class="cs_dash_card_head"><h2 class="font-semibold">Recent leads</h2><a href="dashboard-messages.html" class="cs_text_link text-14">View all <i class="fa-solid fa-arrow-right"></i></a></div>
+                <div class="cs_dash_table" data-lenis-prevent>
+                  <table>
+                    <thead><tr><th>Name</th><th>Interested in</th><th>Received</th><th>Status</th><th><span class="sr-only">Actions</span></th></tr></thead>
+                    <tbody>
+                      <tr><td><div class="cs_table_user"><img src="assets/img/avatar_1.jpg" alt="">Sophia Turner</div></td><td>Beach View Villa</td><td>5 min ago</td><td><span class="cs_status cs_good"><i class="fa-solid fa-circle"></i>New</span></td><td><div class="cs_row_actions"><a href="dashboard-messages.html" aria-label="Reply to Sophia Turner"><i class="fa-solid fa-reply"></i></a><a href="tel:+444547800112" aria-label="Call Sophia Turner"><i class="fa-solid fa-phone"></i></a></div></td></tr>
+                      <tr><td><div class="cs_table_user"><img src="assets/img/avatar_2.jpg" alt="">Marcus Reid</div></td><td>Maple Grove Family Home</td><td>1 h ago</td><td><span class="cs_status cs_warning"><i class="fa-solid fa-calendar"></i>Tour booked</span></td><td><div class="cs_row_actions"><a href="dashboard-messages.html" aria-label="Reply to Marcus Reid"><i class="fa-solid fa-reply"></i></a><a href="tel:+444547800112" aria-label="Call Marcus Reid"><i class="fa-solid fa-phone"></i></a></div></td></tr>
+                      <tr><td><div class="cs_table_user"><img src="assets/img/avatar_3.jpg" alt="">Lena Novak</div></td><td>Riverside Loft Studio</td><td>Yesterday</td><td><span class="cs_status cs_neutral"><i class="fa-solid fa-phone"></i>Contacted</span></td><td><div class="cs_row_actions"><a href="dashboard-messages.html" aria-label="Reply to Lena Novak"><i class="fa-solid fa-reply"></i></a><a href="tel:+444547800112" aria-label="Call Lena Novak"><i class="fa-solid fa-phone"></i></a></div></td></tr>
+                      <tr><td><div class="cs_table_user"><img src="assets/img/avatar_4.jpg" alt="">Omar Haddad</div></td><td>Hillcrest Modern Townhouse</td><td>Yesterday</td><td><span class="cs_status cs_good"><i class="fa-solid fa-circle"></i>New</span></td><td><div class="cs_row_actions"><a href="dashboard-messages.html" aria-label="Reply to Omar Haddad"><i class="fa-solid fa-reply"></i></a><a href="tel:+444547800112" aria-label="Call Omar Haddad"><i class="fa-solid fa-phone"></i></a></div></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div class="w-full max-w-full shrink-0 px-12 xl:flex-none xl:w-1/3">
+              <div class="cs_dash_card h-full">
+                <div class="cs_dash_card_head"><h2 class="font-semibold">Recent activity</h2></div>
+                <ul class="[list-style:none] p-0 m-0">
+                  <li class="relative flex gap-14 pb-20 before:content-[''] before:absolute before:inset-s-19 before:top-40 before:bottom-0 before:w-1 before:bg-[rgba(99,99,99,0.2)] rtl:pb-20 rtl:before:left-auto"><i class="fa-solid fa-circle-check flex-none w-40 h-40 rounded-[50%] grid place-items-center text-chart bg-chart-fill"></i><div><p class="m-0 text-heading">Riverside Loft Studio was approved</p><span class="text-[13px]">1 hour ago</span></div></li>
+                  <li class="relative flex gap-14 pb-20 before:content-[''] before:absolute before:inset-s-19 before:top-40 before:bottom-0 before:w-1 before:bg-[rgba(99,99,99,0.2)] rtl:pb-20 rtl:before:left-auto"><i class="fa-solid fa-calendar flex-none w-40 h-40 rounded-[50%] grid place-items-center text-chart bg-chart-fill"></i><div><p class="m-0 text-heading">Marcus booked a tour for Saturday</p><span class="text-[13px]">3 hours ago</span></div></li>
+                  <li class="relative flex gap-14 pb-20 before:content-[''] before:absolute before:inset-s-19 before:top-40 before:bottom-0 before:w-1 before:bg-[rgba(99,99,99,0.2)] rtl:pb-20 rtl:before:left-auto"><i class="fa-solid fa-tag flex-none w-40 h-40 rounded-[50%] grid place-items-center text-chart bg-chart-fill"></i><div><p class="m-0 text-heading">You reduced Maple Grove to $685,000</p><span class="text-[13px]">Yesterday</span></div></li>
+                  <li class="relative flex gap-14 pb-20 rtl:pb-20"><i class="fa-solid fa-star flex-none w-40 h-40 rounded-[50%] grid place-items-center text-chart bg-chart-fill"></i><div><p class="m-0 text-heading">New 5-star review on Beach View Villa</p><span class="text-[13px]">2 days ago</span></div></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </main>
+        <footer class="p-[20px_30px] text-[14px] [border-top:1px_solid_rgba(99,99,99,0.12)]">© 2026 Dreamwell. All rights reserved.</footer>
+      </div>
+    </div>
+    <!-- End Dashboard -->
+    <!-- Start Scroll To Top Button -->
+    <button type="button" class="cs_scrolltop_btn not-print:flex items-center justify-center rounded-[50%] text-accent">
+      <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 15 15">
+        <path fill="currentColor" fill-rule="evenodd" d="M7.146 2.146a.5.5 0 0 1 .708 0l4 4a.5.5 0 0 1-.708.708L8 3.707V12.5a.5.5 0 0 1-1 0V3.707L3.854 6.854a.5.5 0 1 1-.708-.708z" clip-rule="evenodd"/>
+      </svg>
+    </button>
+    <!-- End Scroll To Top Button -->
+    <!-- Script -->
+    <script src="assets/js/lenis.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+  <head>
+    <!-- Meta Tags -->
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Manage, edit and track your property listings.">
+    <meta name="keywords" content="dashboard, my properties, listing management, real estate, real estate template, property, html template, tailwind css, dreamwell">
+    <meta name="author" content="Laralink">
+    <!-- Site Title -->
+    <title>My Properties | Dreamwell – Real Estate Agency & Property Listing Tailwind CSS Template | Laralink</title>
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/icons/favicon.svg">
+    <!-- Preload fonts -->
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/golos-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- Tailwind Generated CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Theme and direction before the first paint -->
+    <script src="assets/js/theme.js"></script>
+  </head>
+  <body>
+    <!-- Start Preloader -->
+    <div class="cs_preloader not-print:flex items-center justify-center">
+      <div class="cs_preloader_in flex items-center justify-center rounded-[50%]">
+        <span class="flex items-center justify-center bg-surface text-accent">
+          <img src="assets/img/icons/preloader_icon.svg" alt="Dreamwell logo" width="50" height="50">
+        </span>
+      </div>
+    </div>
+    <!-- End Preloader -->
+    <!-- Start Dashboard -->
+    <div class="cs_dash">
+      <aside class="cs_dash_sidebar" aria-label="Dashboard navigation">
+        <a href="index.html" class="cs_dash_logo" aria-label="Back to Dreamwell home"><img src="assets/img/logo.svg" alt="Dreamwell"></a>
+        <button type="button" class="cs_dash_close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+        <p class="cs_dash_label">Main</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard.html"><i class="fa-solid fa-chart-pie"></i>Overview</a></li>
+          <li><a href="dashboard-properties.html" class="active" aria-current="page"><i class="fa-solid fa-building"></i>My Properties<span class="cs_dash_badge">12</span></a></li>
+          <li><a href="dashboard-add-property.html"><i class="fa-solid fa-circle-plus"></i>Add Property</a></li>
+          <li><a href="dashboard-messages.html"><i class="fa-solid fa-comments"></i>Messages<span class="cs_dash_badge">3</span></a></li>
+          <li><a href="dashboard-favorites.html"><i class="fa-solid fa-heart"></i>Favourites</a></li>
+          <li><a href="dashboard-reviews.html"><i class="fa-solid fa-star"></i>Reviews</a></li>
+        </ul>
+        <p class="cs_dash_label">Agents</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard-agents.html"><i class="fa-solid fa-user-tie"></i>All Agents<span class="cs_dash_badge">8</span></a></li>
+          <li><a href="dashboard-add-agent.html"><i class="fa-solid fa-user-plus"></i>Add Agent</a></li>
+        </ul>
+        <p class="cs_dash_label">Blog</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard-posts.html"><i class="fa-solid fa-newspaper"></i>Blog Posts<span class="cs_dash_badge">8</span></a></li>
+          <li><a href="dashboard-add-post.html"><i class="fa-solid fa-pen-nib"></i>Add Post</a></li>
+        </ul>
+        <p class="cs_dash_label">Account</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard-packages.html"><i class="fa-solid fa-credit-card"></i>Plan & Billing</a></li>
+          <li><a href="dashboard-profile.html"><i class="fa-solid fa-user-gear"></i>Profile Settings</a></li>
+          <li><a href="index.html"><i class="fa-solid fa-arrow-up-right-from-square"></i>Back to Website</a></li>
+          <li><a href="login.html"><i class="fa-solid fa-right-from-bracket"></i>Log Out</a></li>
+        </ul>
+        <div class="cs_dash_upgrade">
+          <b>Professional plan</b>
+          <span class="text-14">12 of 25 listings used</span>
+          <div class="cs_usage_track mt-8 mb-16"><span class="w-[48%]"></span></div>
+          <a href="pricing.html" class="cs_btn cs_style_1 not-hover:bg-accent not-hover:text-white font-medium rounded-7 w-full"><span class="cs_btn_text">Upgrade Plan</span></a>
+        </div>
+      </aside>
+      <div class="cs_dash_overlay"></div>
+      <div class="cs_dash_main">
+        <header class="cs_dash_topbar">
+          <button type="button" class="cs_dash_toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+          <h1 class="cs_dash_title font-semibold">My Properties</h1>
+          <form class="cs_dash_search" role="search" action="dashboard-properties.html">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" placeholder="Search listings, leads…" aria-label="Search dashboard">
+          </form>
+          <div class="cs_dash_actions">
+            <button type="button" class="cs_theme_toggle" aria-label="Switch to dark mode" aria-pressed="false"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+            <a href="dashboard-add-property.html" class="cs_btn cs_style_1 not-hover:bg-accent not-hover:text-white font-medium rounded-7 cs_hide_sm"><span class="cs_btn_icon"><i class="fa-solid fa-plus"></i></span><span class="cs_btn_text">Add Property</span></a>
+            <div class="cs_dropdown">
+              <button type="button" class="cs_icon_btn" data-dropdown aria-label="Notifications"><i class="fa-regular fa-bell"></i><span class="cs_dot"></span></button>
+              <div class="cs_dropdown_menu">
+                <div class="cs_dropdown_head">Notifications <a href="#" class="text-14 p-0 text-chart">Mark all read</a></div>
+                <a href="dashboard-messages.html"><i class="fa-solid fa-comment"></i><span>New message from Sophia<small>“Is the villa still available?” · 5 min ago</small></span></a>
+                <a href="dashboard-properties.html"><i class="fa-solid fa-circle-check"></i><span>Listing approved<small>Riverside Loft Studio is now live · 1 h ago</small></span></a>
+                <a href="dashboard-reviews.html"><i class="fa-solid fa-star"></i><span>New 5-star review<small>Marcus reviewed Beach View Villa · 3 h ago</small></span></a>
+              </div>
+            </div>
+            <div class="cs_dropdown">
+              <button type="button" class="cs_user_btn" data-dropdown aria-label="Account menu"><img src="assets/img/team_1.jpg" alt="Amanda Jones"><span class="cs_user_status" aria-hidden="true"></span></button>
+              <div class="cs_dropdown_menu cs_small cs_user_menu">
+                <div class="cs_user_menu_head">
+                  <img src="assets/img/team_1.jpg" alt="">
+                  <div><b>Amanda Jones</b><small>Senior Listing Agent</small></div>
+                </div>
+                <a href="dashboard-profile.html"><i class="fa-solid fa-user"></i>My Profile</a>
+                <a href="dashboard-packages.html"><i class="fa-solid fa-credit-card"></i>Billing</a>
+                <a href="agent-details.html"><i class="fa-solid fa-eye"></i>Public Profile</a>
+                <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i>Log Out</a>
+              </div>
+            </div>
+          </div>
+        </header>
+        <main class="cs_dash_content">
+          <div class="cs_dash_card">
+            <div class="cs_dash_card_head">
+              <div class="cs_tabs_line grow" data-status-tabs="#my_table" role="tablist">
+                <button type="button" class="active" data-status="all">All<span>6</span></button>
+                <button type="button" data-status="Published">Published<span>2</span></button><button type="button" data-status="Pending">Pending<span>1</span></button><button type="button" data-status="Draft">Draft<span>1</span></button><button type="button" data-status="Sold">Sold<span>1</span></button><button type="button" data-status="Expired">Expired<span>1</span></button>
+              </div>
+            </div>
+            <div class="cs_bulk_bar" role="status"><b class="cs_bulk_count">0</b> selected <button type="button" data-bulk-delete><i class="fa-solid fa-trash-can"></i> Delete</button></div>
+            <div class="cs_dash_table" id="my_table" data-lenis-prevent>
+              <table>
+                <thead><tr><th><input type="checkbox" data-select-all aria-label="Select all"></th><th>Property</th><th>Agent</th><th>Price</th><th>Views</th><th>Status</th><th>Actions</th></tr></thead>
+                <tbody>
+                  <tr data-status="Published">
+                    <td><input type="checkbox" aria-label="Select Beach View Villa"></td>
+                    <td><div class="cs_table_property"><img src="assets/img/card_img_1.jpg" alt=""><div><b>Beach View Villa</b><span><i class="fa-solid fa-location-dot"></i> Denpasar, Bali</span></div></div></td>
+                    <td><a href="agent-details.html" class="cs_table_agent"><img src="assets/img/team_1.jpg" alt=""><span><b>Amanda Jones</b><small>Listing agent</small></span></a></td>
+                    <td><b>$1,900/mo</b></td>
+                    <td>1,284</td>
+                    <td><span class="cs_status cs_good"><i class="fa-solid fa-circle-check"></i>Published</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="property-details.html" aria-label="View Beach View Villa"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-add-property.html" aria-label="Edit Beach View Villa"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Beach View Villa"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Published">
+                    <td><input type="checkbox" aria-label="Select Maple Grove Family Home"></td>
+                    <td><div class="cs_table_property"><img src="assets/img/card_img_3.jpg" alt=""><div><b>Maple Grove Family Home</b><span><i class="fa-solid fa-location-dot"></i> Austin, Texas</span></div></div></td>
+                    <td><a href="agent-details.html" class="cs_table_agent"><img src="assets/img/team_2.jpg" alt=""><span><b>Benedict Lin</b><small>Listing agent</small></span></a></td>
+                    <td><b>$685,000</b></td>
+                    <td>942</td>
+                    <td><span class="cs_status cs_good"><i class="fa-solid fa-circle-check"></i>Published</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="property-details.html" aria-label="View Maple Grove Family Home"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-add-property.html" aria-label="Edit Maple Grove Family Home"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Maple Grove Family Home"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Pending">
+                    <td><input type="checkbox" aria-label="Select Riverside Loft Studio"></td>
+                    <td><div class="cs_table_property"><img src="assets/img/card_img_4.jpg" alt=""><div><b>Riverside Loft Studio</b><span><i class="fa-solid fa-location-dot"></i> Brooklyn, New York</span></div></div></td>
+                    <td><a href="agent-details.html" class="cs_table_agent"><img src="assets/img/team_3.jpg" alt=""><span><b>Charlotte Kobe</b><small>Listing agent</small></span></a></td>
+                    <td><b>$2,750/mo</b></td>
+                    <td>611</td>
+                    <td><span class="cs_status cs_warning"><i class="fa-solid fa-clock"></i>Pending</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="property-details.html" aria-label="View Riverside Loft Studio"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-add-property.html" aria-label="Edit Riverside Loft Studio"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Riverside Loft Studio"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Sold">
+                    <td><input type="checkbox" aria-label="Select Hillcrest Modern Townhouse"></td>
+                    <td><div class="cs_table_property"><img src="assets/img/card_img_5.jpg" alt=""><div><b>Hillcrest Modern Townhouse</b><span><i class="fa-solid fa-location-dot"></i> Camden, London</span></div></div></td>
+                    <td><a href="agent-details.html" class="cs_table_agent"><img src="assets/img/team_4.jpg" alt=""><span><b>Damian Angelo</b><small>Listing agent</small></span></a></td>
+                    <td><b>$910,000</b></td>
+                    <td>2,103</td>
+                    <td><span class="cs_status cs_neutral"><i class="fa-solid fa-handshake"></i>Sold</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="property-details.html" aria-label="View Hillcrest Modern Townhouse"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-add-property.html" aria-label="Edit Hillcrest Modern Townhouse"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Hillcrest Modern Townhouse"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Draft">
+                    <td><input type="checkbox" aria-label="Select Palm Court Garden Villa"></td>
+                    <td><div class="cs_table_property"><img src="assets/img/card_img_6.jpg" alt=""><div><b>Palm Court Garden Villa</b><span><i class="fa-solid fa-location-dot"></i> Jumeirah, Dubai</span></div></div></td>
+                    <td><a href="agent-details.html" class="cs_table_agent"><img src="assets/img/team_9.jpg" alt=""><span><b>Evelyn Carter</b><small>Listing agent</small></span></a></td>
+                    <td><b>$6,200/mo</b></td>
+                    <td>378</td>
+                    <td><span class="cs_status cs_neutral"><i class="fa-solid fa-file-pen"></i>Draft</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="property-details.html" aria-label="View Palm Court Garden Villa"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-add-property.html" aria-label="Edit Palm Court Garden Villa"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Palm Court Garden Villa"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Expired">
+                    <td><input type="checkbox" aria-label="Select Shangri la Apartment Unit"></td>
+                    <td><div class="cs_table_property"><img src="assets/img/card_img_2.jpg" alt=""><div><b>Shangri la Apartment Unit</b><span><i class="fa-solid fa-location-dot"></i> Bukit Merah, Singapore</span></div></div></td>
+                    <td><a href="agent-details.html" class="cs_table_agent"><img src="assets/img/team_6.jpg" alt=""><span><b>Felix Morgan</b><small>Listing agent</small></span></a></td>
+                    <td><b>$420,000</b></td>
+                    <td>87</td>
+                    <td><span class="cs_status cs_critical"><i class="fa-solid fa-circle-exclamation"></i>Expired</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="property-details.html" aria-label="View Shangri la Apartment Unit"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-add-property.html" aria-label="Edit Shangri la Apartment Unit"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Shangri la Apartment Unit"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="flex justify-between items-center flex-wrap gap-16 mt-24">
+              <span class="text-14">Showing 1–6 of 12 listings</span>
+              <div class="cs_chips cs_page_chips" data-choice role="group" aria-label="Pagination"><button type="button" class="active" aria-label="Page 1">1</button><button type="button" aria-label="Page 2">2</button></div>
+            </div>
+          </div>
+        </main>
+        <footer class="p-[20px_30px] text-[14px] [border-top:1px_solid_rgba(99,99,99,0.12)]">© 2026 Dreamwell. All rights reserved.</footer>
+      </div>
+    </div>
+    <!-- End Dashboard -->
+    <!-- Start Scroll To Top Button -->
+    <button type="button" class="cs_scrolltop_btn not-print:flex items-center justify-center rounded-[50%] text-accent">
+      <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 15 15">
+        <path fill="currentColor" fill-rule="evenodd" d="M7.146 2.146a.5.5 0 0 1 .708 0l4 4a.5.5 0 0 1-.708.708L8 3.707V12.5a.5.5 0 0 1-1 0V3.707L3.854 6.854a.5.5 0 1 1-.708-.708z" clip-rule="evenodd"/>
+      </svg>
+    </button>
+    <!-- End Scroll To Top Button -->
+    <!-- Script -->
+    <script src="assets/js/lenis.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+*.md
+node_modules/
+assets/css/style.css
+
+# Agent/tool directories
+.kilo/
+.klo/
+live/

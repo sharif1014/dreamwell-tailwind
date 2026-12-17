@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+  <head>
+    <!-- Meta Tags -->
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Manage agents: add, edit, approve or remove agent accounts.">
+    <meta name="keywords" content="dashboard, agents, agent management, real estate, real estate template, property, html template, tailwind css, dreamwell">
+    <meta name="author" content="Laralink">
+    <!-- Site Title -->
+    <title>Agents | Dreamwell – Real Estate Agency & Property Listing Tailwind CSS Template | Laralink</title>
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/icons/favicon.svg">
+    <!-- Preload fonts -->
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/golos-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- Tailwind Generated CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Theme and direction before the first paint -->
+    <script src="assets/js/theme.js"></script>
+  </head>
+  <body>
+    <!-- Start Preloader -->
+    <div class="cs_preloader not-print:flex items-center justify-center">
+      <div class="cs_preloader_in flex items-center justify-center rounded-[50%]">
+        <span class="flex items-center justify-center bg-surface text-accent">
+          <img src="assets/img/icons/preloader_icon.svg" alt="Dreamwell logo" width="50" height="50">
+        </span>
+      </div>
+    </div>
+    <!-- End Preloader -->
+    <!-- Start Dashboard -->
+    <div class="cs_dash">
+      <aside class="cs_dash_sidebar" aria-label="Dashboard navigation">
+        <a href="index.html" class="cs_dash_logo" aria-label="Back to Dreamwell home"><img src="assets/img/logo.svg" alt="Dreamwell"></a>
+        <button type="button" class="cs_dash_close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+        <p class="cs_dash_label">Main</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard.html"><i class="fa-solid fa-chart-pie"></i>Overview</a></li>
+          <li><a href="dashboard-properties.html"><i class="fa-solid fa-building"></i>My Properties<span class="cs_dash_badge">12</span></a></li>
+          <li><a href="dashboard-add-property.html"><i class="fa-solid fa-circle-plus"></i>Add Property</a></li>
+          <li><a href="dashboard-messages.html"><i class="fa-solid fa-comments"></i>Messages<span class="cs_dash_badge">3</span></a></li>
+          <li><a href="dashboard-favorites.html"><i class="fa-solid fa-heart"></i>Favourites</a></li>
+          <li><a href="dashboard-reviews.html"><i class="fa-solid fa-star"></i>Reviews</a></li>
+        </ul>
+        <p class="cs_dash_label">Agents</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard-agents.html" class="active" aria-current="page"><i class="fa-solid fa-user-tie"></i>All Agents<span class="cs_dash_badge">8</span></a></li>
+          <li><a href="dashboard-add-agent.html"><i class="fa-solid fa-user-plus"></i>Add Agent</a></li>
+        </ul>
+        <p class="cs_dash_label">Blog</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard-posts.html"><i class="fa-solid fa-newspaper"></i>Blog Posts<span class="cs_dash_badge">8</span></a></li>
+          <li><a href="dashboard-add-post.html"><i class="fa-solid fa-pen-nib"></i>Add Post</a></li>
+        </ul>
+        <p class="cs_dash_label">Account</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard-packages.html"><i class="fa-solid fa-credit-card"></i>Plan & Billing</a></li>
+          <li><a href="dashboard-profile.html"><i class="fa-solid fa-user-gear"></i>Profile Settings</a></li>
+          <li><a href="index.html"><i class="fa-solid fa-arrow-up-right-from-square"></i>Back to Website</a></li>
+          <li><a href="login.html"><i class="fa-solid fa-right-from-bracket"></i>Log Out</a></li>
+        </ul>
+        <div class="cs_dash_upgrade">
+          <b>Professional plan</b>
+          <span class="text-14">12 of 25 listings used</span>
+          <div class="cs_usage_track mt-8 mb-16"><span class="w-[48%]"></span></div>
+          <a href="pricing.html" class="cs_btn cs_style_1 not-hover:bg-accent not-hover:text-white font-medium rounded-7 w-full"><span class="cs_btn_text">Upgrade Plan</span></a>
+        </div>
+      </aside>
+      <div class="cs_dash_overlay"></div>
+      <div class="cs_dash_main">
+        <header class="cs_dash_topbar">
+          <button type="button" class="cs_dash_toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+          <h1 class="cs_dash_title font-semibold">Agents</h1>
+          <form class="cs_dash_search" role="search" action="dashboard-properties.html">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" placeholder="Search listings, leads…" aria-label="Search dashboard">
+          </form>
+          <div class="cs_dash_actions">
+            <button type="button" class="cs_theme_toggle" aria-label="Switch to dark mode" aria-pressed="false"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+            <a href="dashboard-add-property.html" class="cs_btn cs_style_1 not-hover:bg-accent not-hover:text-white font-medium rounded-7 cs_hide_sm"><span class="cs_btn_icon"><i class="fa-solid fa-plus"></i></span><span class="cs_btn_text">Add Property</span></a>
+            <div class="cs_dropdown">
+              <button type="button" class="cs_icon_btn" data-dropdown aria-label="Notifications"><i class="fa-regular fa-bell"></i><span class="cs_dot"></span></button>
+              <div class="cs_dropdown_menu">
+                <div class="cs_dropdown_head">Notifications <a href="#" class="text-14 p-0 text-chart">Mark all read</a></div>
+                <a href="dashboard-messages.html"><i class="fa-solid fa-comment"></i><span>New message from Sophia<small>“Is the villa still available?” · 5 min ago</small></span></a>
+                <a href="dashboard-properties.html"><i class="fa-solid fa-circle-check"></i><span>Listing approved<small>Riverside Loft Studio is now live · 1 h ago</small></span></a>
+                <a href="dashboard-reviews.html"><i class="fa-solid fa-star"></i><span>New 5-star review<small>Marcus reviewed Beach View Villa · 3 h ago</small></span></a>
+              </div>
+            </div>
+            <div class="cs_dropdown">
+              <button type="button" class="cs_user_btn" data-dropdown aria-label="Account menu"><img src="assets/img/team_1.jpg" alt="Amanda Jones"><span class="cs_user_status" aria-hidden="true"></span></button>
+              <div class="cs_dropdown_menu cs_small cs_user_menu">
+                <div class="cs_user_menu_head">
+                  <img src="assets/img/team_1.jpg" alt="">
+                  <div><b>Amanda Jones</b><small>Senior Listing Agent</small></div>
+                </div>
+                <a href="dashboard-profile.html"><i class="fa-solid fa-user"></i>My Profile</a>
+                <a href="dashboard-packages.html"><i class="fa-solid fa-credit-card"></i>Billing</a>
+                <a href="agent-details.html"><i class="fa-solid fa-eye"></i>Public Profile</a>
+                <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i>Log Out</a>
+              </div>
+            </div>
+          </div>
+        </header>
+        <main class="cs_dash_content">
+          <div class="cs_dash_card">
+            <div class="cs_dash_card_head">
+              <div class="cs_tabs_line grow" data-status-tabs="#agent_table" role="tablist">
+                <button type="button" class="active" data-status="all">All<span>8</span></button>
+                <button type="button" data-status="Active">Active<span>5</span></button><button type="button" data-status="Pending">Pending<span>2</span></button><button type="button" data-status="Suspended">Suspended<span>1</span></button>
+              </div>
+              <a href="dashboard-add-agent.html" class="cs_btn cs_style_1 not-hover:bg-accent not-hover:text-white font-medium rounded-7"><span class="cs_btn_icon"><i class="fa-solid fa-user-plus"></i></span><span class="cs_btn_text">Add New Agent</span></a>
+            </div>
+            <div class="cs_bulk_bar" role="status"><b class="cs_bulk_count">0</b> selected <button type="button" data-bulk-delete><i class="fa-solid fa-trash-can"></i> Delete</button></div>
+            <div class="cs_dash_table" id="agent_table" data-lenis-prevent>
+              <table>
+                <thead><tr><th><input type="checkbox" data-select-all aria-label="Select all"></th><th>Agent</th><th>Role</th><th>Listings</th><th>Rating</th><th>Status</th><th>Actions</th></tr></thead>
+                <tbody>
+                  <tr data-status="Active">
+                    <td><input type="checkbox" aria-label="Select Amanda Jones"></td>
+                    <td><div class="cs_table_user"><img src="assets/img/team_1.jpg" alt=""><div><a href="dashboard-edit-agent.html"><b class="text-heading block">Amanda Jones</b></a><span>amanda@dreamwell.com</span></div></div></td>
+                    <td>Realtor<span class="block text-14"><i class="fa-solid fa-location-dot"></i> New York</span></td>
+                    <td>24</td>
+                    <td><i class="fa-solid fa-star text-accent"></i> 4.9</td>
+                    <td><span class="cs_status cs_good"><i class="fa-solid fa-circle-check"></i>Active</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="agent-details.html" aria-label="View Amanda Jones public profile"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-agent.html" aria-label="Edit Amanda Jones"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Amanda Jones"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Active">
+                    <td><input type="checkbox" aria-label="Select Benedict Lin"></td>
+                    <td><div class="cs_table_user"><img src="assets/img/team_2.jpg" alt=""><div><a href="dashboard-edit-agent.html"><b class="text-heading block">Benedict Lin</b></a><span>benedict@dreamwell.com</span></div></div></td>
+                    <td>Broker<span class="block text-14"><i class="fa-solid fa-location-dot"></i> London</span></td>
+                    <td>31</td>
+                    <td><i class="fa-solid fa-star text-accent"></i> 4.8</td>
+                    <td><span class="cs_status cs_good"><i class="fa-solid fa-circle-check"></i>Active</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="agent-details.html" aria-label="View Benedict Lin public profile"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-agent.html" aria-label="Edit Benedict Lin"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Benedict Lin"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Active">
+                    <td><input type="checkbox" aria-label="Select Charlotte Kobe"></td>
+                    <td><div class="cs_table_user"><img src="assets/img/team_3.jpg" alt=""><div><a href="dashboard-edit-agent.html"><b class="text-heading block">Charlotte Kobe</b></a><span>charlotte@dreamwell.com</span></div></div></td>
+                    <td>Broker<span class="block text-14"><i class="fa-solid fa-location-dot"></i> California</span></td>
+                    <td>18</td>
+                    <td><i class="fa-solid fa-star text-accent"></i> 4.7</td>
+                    <td><span class="cs_status cs_good"><i class="fa-solid fa-circle-check"></i>Active</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="agent-details.html" aria-label="View Charlotte Kobe public profile"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-agent.html" aria-label="Edit Charlotte Kobe"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Charlotte Kobe"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Active">
+                    <td><input type="checkbox" aria-label="Select Damian Angelo"></td>
+                    <td><div class="cs_table_user"><img src="assets/img/team_4.jpg" alt=""><div><a href="dashboard-edit-agent.html"><b class="text-heading block">Damian Angelo</b></a><span>damian@dreamwell.com</span></div></div></td>
+                    <td>Real Estate Agent<span class="block text-14"><i class="fa-solid fa-location-dot"></i> Chicago</span></td>
+                    <td>42</td>
+                    <td><i class="fa-solid fa-star text-accent"></i> 4.9</td>
+                    <td><span class="cs_status cs_good"><i class="fa-solid fa-circle-check"></i>Active</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="agent-details.html" aria-label="View Damian Angelo public profile"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-agent.html" aria-label="Edit Damian Angelo"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Damian Angelo"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Suspended">
+                    <td><input type="checkbox" aria-label="Select Evelyn Carter"></td>
+                    <td><div class="cs_table_user"><img src="assets/img/team_9.jpg" alt=""><div><a href="dashboard-edit-agent.html"><b class="text-heading block">Evelyn Carter</b></a><span>evelyn@dreamwell.com</span></div></div></td>
+                    <td>Property Manager<span class="block text-14"><i class="fa-solid fa-location-dot"></i> New York</span></td>
+                    <td>15</td>
+                    <td><i class="fa-solid fa-star text-accent"></i> 4.6</td>
+                    <td><span class="cs_status cs_neutral"><i class="fa-solid fa-ban"></i>Suspended</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="agent-details.html" aria-label="View Evelyn Carter public profile"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-agent.html" aria-label="Edit Evelyn Carter"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Evelyn Carter"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Active">
+                    <td><input type="checkbox" aria-label="Select Felix Morgan"></td>
+                    <td><div class="cs_table_user"><img src="assets/img/team_6.jpg" alt=""><div><a href="dashboard-edit-agent.html"><b class="text-heading block">Felix Morgan</b></a><span>felix@dreamwell.com</span></div></div></td>
+                    <td>Real Estate Agent<span class="block text-14"><i class="fa-solid fa-location-dot"></i> California</span></td>
+                    <td>27</td>
+                    <td><i class="fa-solid fa-star text-accent"></i> 4.8</td>
+                    <td><span class="cs_status cs_good"><i class="fa-solid fa-circle-check"></i>Active</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="agent-details.html" aria-label="View Felix Morgan public profile"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-agent.html" aria-label="Edit Felix Morgan"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Felix Morgan"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Pending">
+                    <td><input type="checkbox" aria-label="Select Grace Whitman"></td>
+                    <td><div class="cs_table_user"><img src="assets/img/team_7.jpg" alt=""><div><a href="dashboard-edit-agent.html"><b class="text-heading block">Grace Whitman</b></a><span>grace@dreamwell.com</span></div></div></td>
+                    <td>Realtor<span class="block text-14"><i class="fa-solid fa-location-dot"></i> London</span></td>
+                    <td>0</td>
+                    <td>–</td>
+                    <td><span class="cs_status cs_warning"><i class="fa-solid fa-clock"></i>Pending</span></td>
+                    <td><div class="cs_row_actions">
+                      <button type="button" data-approve-agent aria-label="Approve Grace Whitman" title="Approve"><i class="fa-solid fa-check"></i></button>
+                      <a href="agent-details.html" aria-label="View Grace Whitman public profile"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-agent.html" aria-label="Edit Grace Whitman"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Grace Whitman"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Pending">
+                    <td><input type="checkbox" aria-label="Select Henry Okafor"></td>
+                    <td><div class="cs_table_user"><img src="assets/img/team_8.jpg" alt=""><div><a href="dashboard-edit-agent.html"><b class="text-heading block">Henry Okafor</b></a><span>henry@dreamwell.com</span></div></div></td>
+                    <td>Broker<span class="block text-14"><i class="fa-solid fa-location-dot"></i> Chicago</span></td>
+                    <td>0</td>
+                    <td>–</td>
+                    <td><span class="cs_status cs_warning"><i class="fa-solid fa-clock"></i>Pending</span></td>
+                    <td><div class="cs_row_actions">
+                      <button type="button" data-approve-agent aria-label="Approve Henry Okafor" title="Approve"><i class="fa-solid fa-check"></i></button>
+                      <a href="agent-details.html" aria-label="View Henry Okafor public profile"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-agent.html" aria-label="Edit Henry Okafor"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Henry Okafor"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="flex justify-between items-center flex-wrap gap-16 mt-24">
+              <span class="text-14">Showing 1–8 of 8 agents</span>
+            </div>
+          </div>
+        </main>
+        <footer class="p-[20px_30px] text-[14px] [border-top:1px_solid_rgba(99,99,99,0.12)]">© 2026 Dreamwell. All rights reserved.</footer>
+      </div>
+    </div>
+    <!-- End Dashboard -->
+    <!-- Start Scroll To Top Button -->
+    <button type="button" class="cs_scrolltop_btn not-print:flex items-center justify-center rounded-[50%] text-accent">
+      <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 15 15">
+        <path fill="currentColor" fill-rule="evenodd" d="M7.146 2.146a.5.5 0 0 1 .708 0l4 4a.5.5 0 0 1-.708.708L8 3.707V12.5a.5.5 0 0 1-1 0V3.707L3.854 6.854a.5.5 0 1 1-.708-.708z" clip-rule="evenodd"/>
+      </svg>
+    </button>
+    <!-- End Scroll To Top Button -->
+    <!-- Script -->
+    <script src="assets/js/lenis.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

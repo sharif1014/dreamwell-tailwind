@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+  <head>
+    <!-- Meta Tags -->
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Printable invoice for your Dreamwell subscription.">
+    <meta name="keywords" content="invoice, billing, payment receipt, real estate, real estate template, property, html template, tailwind css, dreamwell">
+    <meta name="author" content="Laralink">
+    <!-- Site Title -->
+    <title>Invoice | Dreamwell – Real Estate Agency & Property Listing Tailwind CSS Template | Laralink</title>
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/icons/favicon.svg">
+    <!-- Preload fonts -->
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/golos-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- Tailwind Generated CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Theme and direction before the first paint -->
+    <script src="assets/js/theme.js"></script>
+  </head>
+  <body class="bg-light-gray">
+    <!-- Start Preloader -->
+    <div class="cs_preloader not-print:flex items-center justify-center">
+      <div class="cs_preloader_in flex items-center justify-center rounded-[50%]">
+        <span class="flex items-center justify-center bg-surface text-accent">
+          <img src="assets/img/icons/preloader_icon.svg" alt="Dreamwell logo" width="50" height="50">
+        </span>
+      </div>
+    </div>
+    <!-- End Preloader -->
+    <!-- Start Invoice -->
+    <div class="cs_invoice_actions flex justify-center gap-16 pt-24 flex-wrap">
+      <a href="dashboard-packages.html" class="cs_btn cs_style_1 cs_type_1 not-hover:text-accent font-medium rounded-7"><span class="cs_btn_icon"><i class="fa-solid fa-arrow-left"></i></span><span class="cs_btn_text">Back to Billing</span></a>
+      <button type="button" data-print class="cs_btn cs_style_1 not-hover:bg-accent not-hover:text-white font-medium rounded-7"><span class="cs_btn_icon"><i class="fa-solid fa-print"></i></span><span class="cs_btn_text">Print / Save PDF</span></button>
+    </div>
+    <article class="cs_invoice">
+      <div class="flex justify-between flex-wrap gap-20 pb-30 mb-30 [border-bottom:2px_solid_var(--color-heading)]">
+        <div><img src="assets/img/logo.svg" alt="Dreamwell" class="mb-14 h-42"><p class="mb-0 text-14">Realtor Office Building 5F<br>123 Anywhere St., Any City, 12345</p></div>
+        <div class="text-end"><h1 class="text-40 max-lg:text-[36px] font-semibold mb-6">Invoice</h1><p class="mb-10">#INV-2026-011</p><span class="inline-flex items-center gap-8 p-[6px_14px] rounded-30 font-semibold text-heading bg-chart-fill"><i class="fa-solid fa-circle-check text-good"></i>Paid</span></div>
+      </div>
+      <div class="grid grid-cols-[repeat(3,1fr)] gap-20 mb-30 max-md:grid-cols-[1fr]">
+        <div><span class="text-14">Billed to</span><b class="block text-heading">Amanda Jones</b><span class="text-14">amanda@dreamwell.com<br>Manhattan, New York</span></div>
+        <div><span class="text-14">Issue date</span><b class="block text-heading">November 1, 2026</b><span class="text-14">Due date</span><b class="block text-heading">November 1, 2026</b></div>
+        <div><span class="text-14">Payment method</span><b class="block text-heading">Visa •••• 4242</b><span class="text-14">Billing period</span><b class="block text-heading">Nov 1 – Nov 30, 2026</b></div>
+      </div>
+      <div class="cs_dash_table">
+        <table>
+          <thead><tr><th>Description</th><th>Qty</th><th>Unit price</th><th>Amount</th></tr></thead>
+          <tbody>
+            <tr><td><b class="text-heading">Professional plan</b><br><span class="text-14">25 listings, 5 featured, lead analytics</span></td><td>1</td><td>$29.00</td><td>$29.00</td></tr>
+            <tr><td><b class="text-heading">Featured listing boost</b><br><span class="text-14">Beach View Villa · 7 days</span></td><td>1</td><td>$15.00</td><td>$15.00</td></tr>
+            <tr><td><b class="text-heading">Promo code WELCOME10</b></td><td>1</td><td>–$4.40</td><td>–$4.40</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cs_invoice_total mt-24">
+        <div><span>Subtotal</span><span>$39.60</span></div>
+        <div><span>Tax (8.875%)</span><span>$3.51</span></div>
+        <div class="mt-6 pt-14 [border-top:2px_solid_var(--color-heading)] font-heading text-[22px] font-semibold text-heading"><span>Total paid</span><span>$43.11</span></div>
+      </div>
+      <p class="text-14 mt-48 mb-0">Thank you for choosing Dreamwell. Questions about this invoice? Email <a class="text-chart" href="mailto:billing@dreamwell.com">billing@dreamwell.com</a>.</p>
+    </article>
+    <!-- End Invoice -->
+    <!-- Start Scroll To Top Button -->
+    <button type="button" class="cs_scrolltop_btn not-print:flex items-center justify-center rounded-[50%] text-accent">
+      <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 15 15">
+        <path fill="currentColor" fill-rule="evenodd" d="M7.146 2.146a.5.5 0 0 1 .708 0l4 4a.5.5 0 0 1-.708.708L8 3.707V12.5a.5.5 0 0 1-1 0V3.707L3.854 6.854a.5.5 0 1 1-.708-.708z" clip-rule="evenodd"/>
+      </svg>
+    </button>
+    <!-- End Scroll To Top Button -->
+    <!-- Script -->
+    <script src="assets/js/lenis.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

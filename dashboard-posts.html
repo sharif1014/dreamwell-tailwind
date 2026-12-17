@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+  <head>
+    <!-- Meta Tags -->
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Manage, edit and track your blog posts.">
+    <meta name="keywords" content="dashboard, blog posts, post management, real estate, real estate template, property, html template, tailwind css, dreamwell">
+    <meta name="author" content="Laralink">
+    <!-- Site Title -->
+    <title>Blog Posts | Dreamwell – Real Estate Agency & Property Listing Tailwind CSS Template | Laralink</title>
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/icons/favicon.svg">
+    <!-- Preload fonts -->
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/golos-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- Tailwind Generated CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Theme and direction before the first paint -->
+    <script src="assets/js/theme.js"></script>
+  </head>
+  <body>
+    <!-- Start Preloader -->
+    <div class="cs_preloader not-print:flex items-center justify-center">
+      <div class="cs_preloader_in flex items-center justify-center rounded-[50%]">
+        <span class="flex items-center justify-center bg-surface text-accent">
+          <img src="assets/img/icons/preloader_icon.svg" alt="Dreamwell logo" width="50" height="50">
+        </span>
+      </div>
+    </div>
+    <!-- End Preloader -->
+    <!-- Start Dashboard -->
+    <div class="cs_dash">
+      <aside class="cs_dash_sidebar" aria-label="Dashboard navigation">
+        <a href="index.html" class="cs_dash_logo" aria-label="Back to Dreamwell home"><img src="assets/img/logo.svg" alt="Dreamwell"></a>
+        <button type="button" class="cs_dash_close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+        <p class="cs_dash_label">Main</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard.html"><i class="fa-solid fa-chart-pie"></i>Overview</a></li>
+          <li><a href="dashboard-properties.html"><i class="fa-solid fa-building"></i>My Properties<span class="cs_dash_badge">12</span></a></li>
+          <li><a href="dashboard-add-property.html"><i class="fa-solid fa-circle-plus"></i>Add Property</a></li>
+          <li><a href="dashboard-messages.html"><i class="fa-solid fa-comments"></i>Messages<span class="cs_dash_badge">3</span></a></li>
+          <li><a href="dashboard-favorites.html"><i class="fa-solid fa-heart"></i>Favourites</a></li>
+          <li><a href="dashboard-reviews.html"><i class="fa-solid fa-star"></i>Reviews</a></li>
+        </ul>
+        <p class="cs_dash_label">Agents</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard-agents.html"><i class="fa-solid fa-user-tie"></i>All Agents<span class="cs_dash_badge">8</span></a></li>
+          <li><a href="dashboard-add-agent.html"><i class="fa-solid fa-user-plus"></i>Add Agent</a></li>
+        </ul>
+        <p class="cs_dash_label">Blog</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard-posts.html" class="active" aria-current="page"><i class="fa-solid fa-newspaper"></i>Blog Posts<span class="cs_dash_badge">8</span></a></li>
+          <li><a href="dashboard-add-post.html"><i class="fa-solid fa-pen-nib"></i>Add Post</a></li>
+        </ul>
+        <p class="cs_dash_label">Account</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard-packages.html"><i class="fa-solid fa-credit-card"></i>Plan & Billing</a></li>
+          <li><a href="dashboard-profile.html"><i class="fa-solid fa-user-gear"></i>Profile Settings</a></li>
+          <li><a href="index.html"><i class="fa-solid fa-arrow-up-right-from-square"></i>Back to Website</a></li>
+          <li><a href="login.html"><i class="fa-solid fa-right-from-bracket"></i>Log Out</a></li>
+        </ul>
+        <div class="cs_dash_upgrade">
+          <b>Professional plan</b>
+          <span class="text-14">12 of 25 listings used</span>
+          <div class="cs_usage_track mt-8 mb-16"><span class="w-[48%]"></span></div>
+          <a href="pricing.html" class="cs_btn cs_style_1 not-hover:bg-accent not-hover:text-white font-medium rounded-7 w-full"><span class="cs_btn_text">Upgrade Plan</span></a>
+        </div>
+      </aside>
+      <div class="cs_dash_overlay"></div>
+      <div class="cs_dash_main">
+        <header class="cs_dash_topbar">
+          <button type="button" class="cs_dash_toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+          <h1 class="cs_dash_title font-semibold">Blog Posts</h1>
+          <form class="cs_dash_search" role="search" action="dashboard-properties.html">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" placeholder="Search listings, leads…" aria-label="Search dashboard">
+          </form>
+          <div class="cs_dash_actions">
+            <button type="button" class="cs_theme_toggle" aria-label="Switch to dark mode" aria-pressed="false"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+            <a href="dashboard-add-property.html" class="cs_btn cs_style_1 not-hover:bg-accent not-hover:text-white font-medium rounded-7 cs_hide_sm"><span class="cs_btn_icon"><i class="fa-solid fa-plus"></i></span><span class="cs_btn_text">Add Property</span></a>
+            <div class="cs_dropdown">
+              <button type="button" class="cs_icon_btn" data-dropdown aria-label="Notifications"><i class="fa-regular fa-bell"></i><span class="cs_dot"></span></button>
+              <div class="cs_dropdown_menu">
+                <div class="cs_dropdown_head">Notifications <a href="#" class="text-14 p-0 text-chart">Mark all read</a></div>
+                <a href="dashboard-messages.html"><i class="fa-solid fa-comment"></i><span>New message from Sophia<small>“Is the villa still available?” · 5 min ago</small></span></a>
+                <a href="dashboard-properties.html"><i class="fa-solid fa-circle-check"></i><span>Listing approved<small>Riverside Loft Studio is now live · 1 h ago</small></span></a>
+                <a href="dashboard-reviews.html"><i class="fa-solid fa-star"></i><span>New 5-star review<small>Marcus reviewed Beach View Villa · 3 h ago</small></span></a>
+              </div>
+            </div>
+            <div class="cs_dropdown">
+              <button type="button" class="cs_user_btn" data-dropdown aria-label="Account menu"><img src="assets/img/team_1.jpg" alt="Amanda Jones"><span class="cs_user_status" aria-hidden="true"></span></button>
+              <div class="cs_dropdown_menu cs_small cs_user_menu">
+                <div class="cs_user_menu_head">
+                  <img src="assets/img/team_1.jpg" alt="">
+                  <div><b>Amanda Jones</b><small>Senior Listing Agent</small></div>
+                </div>
+                <a href="dashboard-profile.html"><i class="fa-solid fa-user"></i>My Profile</a>
+                <a href="dashboard-packages.html"><i class="fa-solid fa-credit-card"></i>Billing</a>
+                <a href="agent-details.html"><i class="fa-solid fa-eye"></i>Public Profile</a>
+                <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i>Log Out</a>
+              </div>
+            </div>
+          </div>
+        </header>
+        <main class="cs_dash_content">
+          <div class="cs_dash_card">
+            <div class="cs_dash_card_head">
+              <div class="cs_tabs_line grow" data-status-tabs="#post_table" role="tablist">
+                <button type="button" class="active" data-status="all">All<span>8</span></button>
+                <button type="button" data-status="Published">Published<span>4</span></button><button type="button" data-status="Scheduled">Scheduled<span>1</span></button><button type="button" data-status="Pending">Pending<span>1</span></button><button type="button" data-status="Draft">Draft<span>2</span></button>
+              </div>
+              <a href="dashboard-add-post.html" class="cs_btn cs_style_1 not-hover:bg-accent not-hover:text-white font-medium rounded-7"><span class="cs_btn_icon"><i class="fa-solid fa-plus"></i></span><span class="cs_btn_text">Add New Post</span></a>
+            </div>
+            <div class="cs_bulk_bar" role="status"><b class="cs_bulk_count">0</b> selected <button type="button" data-bulk-delete><i class="fa-solid fa-trash-can"></i> Delete</button></div>
+            <div class="cs_dash_table" id="post_table" data-lenis-prevent>
+              <table>
+                <thead><tr><th><input type="checkbox" data-select-all aria-label="Select all"></th><th>Post</th><th>Category</th><th>Views</th><th>Comments</th><th>Status</th><th>Actions</th></tr></thead>
+                <tbody>
+                  <tr data-status="Published">
+                    <td><input type="checkbox" aria-label="Select 5 Most Comfortable Areas for Living Space in London"></td>
+                    <td><div class="cs_table_property min-w-xs items-start"><img class="flex-none" src="assets/img/post_img_7.jpg" alt=""><div><a class="block mb-4 text-heading leading-[1.4] hover:text-chart rtl:mb-4" href="dashboard-edit-post.html"><b>5 Most Comfortable Areas for Living Space in London</b></a><span class="leading-[1.4]"><i class="fa-regular fa-calendar"></i> 16 Mar 2024</span></div></div></td>
+                    <td>Property</td>
+                    <td>8,420</td>
+                    <td>23</td>
+                    <td><span class="cs_status cs_good"><i class="fa-solid fa-circle-check"></i>Published</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="blog-details.html" aria-label="View 5 Most Comfortable Areas for Living Space in London"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-post.html" aria-label="Edit 5 Most Comfortable Areas for Living Space in London"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete 5 Most Comfortable Areas for Living Space in London"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Published">
+                    <td><input type="checkbox" aria-label="Select 5 Tips on Choosing Comfortable Housing for Families"></td>
+                    <td><div class="cs_table_property min-w-xs items-start"><img class="flex-none" src="assets/img/post_img_8.jpg" alt=""><div><a class="block mb-4 text-heading leading-[1.4] hover:text-chart rtl:mb-4" href="dashboard-edit-post.html"><b>5 Tips on Choosing Comfortable Housing for Families</b></a><span class="leading-[1.4]"><i class="fa-regular fa-calendar"></i> 02 Mar 2024</span></div></div></td>
+                    <td>Tips</td>
+                    <td>5,106</td>
+                    <td>14</td>
+                    <td><span class="cs_status cs_good"><i class="fa-solid fa-circle-check"></i>Published</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="blog-details.html" aria-label="View 5 Tips on Choosing Comfortable Housing for Families"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-post.html" aria-label="Edit 5 Tips on Choosing Comfortable Housing for Families"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete 5 Tips on Choosing Comfortable Housing for Families"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Scheduled">
+                    <td><input type="checkbox" aria-label="Select How to Prepare Your Home for a Spring Sale"></td>
+                    <td><div class="cs_table_property min-w-xs items-start"><img class="flex-none" src="assets/img/post_img_1.jpg" alt=""><div><a class="block mb-4 text-heading leading-[1.4] hover:text-chart rtl:mb-4" href="dashboard-edit-post.html"><b>How to Prepare Your Home for a Spring Sale</b></a><span class="leading-[1.4]"><i class="fa-regular fa-calendar"></i> 05 Dec 2026</span></div></div></td>
+                    <td>Business</td>
+                    <td>–</td>
+                    <td>–</td>
+                    <td><span class="cs_status cs_warning"><i class="fa-solid fa-calendar"></i>Scheduled</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="blog-details.html" aria-label="View How to Prepare Your Home for a Spring Sale"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-post.html" aria-label="Edit How to Prepare Your Home for a Spring Sale"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete How to Prepare Your Home for a Spring Sale"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Published">
+                    <td><input type="checkbox" aria-label="Select A First-Timer’s Guide to Mortgage Pre-Approval"></td>
+                    <td><div class="cs_table_property min-w-xs items-start"><img class="flex-none" src="assets/img/post_img_2.jpg" alt=""><div><a class="block mb-4 text-heading leading-[1.4] hover:text-chart rtl:mb-4" href="dashboard-edit-post.html"><b>A First-Timer’s Guide to Mortgage Pre-Approval</b></a><span class="leading-[1.4]"><i class="fa-regular fa-calendar"></i> 18 Feb 2024</span></div></div></td>
+                    <td>Finance</td>
+                    <td>3,872</td>
+                    <td>9</td>
+                    <td><span class="cs_status cs_good"><i class="fa-solid fa-circle-check"></i>Published</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="blog-details.html" aria-label="View A First-Timer’s Guide to Mortgage Pre-Approval"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-post.html" aria-label="Edit A First-Timer’s Guide to Mortgage Pre-Approval"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete A First-Timer’s Guide to Mortgage Pre-Approval"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Pending">
+                    <td><input type="checkbox" aria-label="Select What Landlords Should Know About New Rental Rules"></td>
+                    <td><div class="cs_table_property min-w-xs items-start"><img class="flex-none" src="assets/img/post_img_3.jpg" alt=""><div><a class="block mb-4 text-heading leading-[1.4] hover:text-chart rtl:mb-4" href="dashboard-edit-post.html"><b>What Landlords Should Know About New Rental Rules</b></a><span class="leading-[1.4]"><i class="fa-regular fa-calendar"></i> Submitted 26 Nov 2026</span></div></div></td>
+                    <td>Management</td>
+                    <td>–</td>
+                    <td>–</td>
+                    <td><span class="cs_status cs_warning"><i class="fa-solid fa-clock"></i>Pending</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="blog-details.html" aria-label="View What Landlords Should Know About New Rental Rules"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-post.html" aria-label="Edit What Landlords Should Know About New Rental Rules"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete What Landlords Should Know About New Rental Rules"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Draft">
+                    <td><input type="checkbox" aria-label="Select Small Apartment, Big Style: 7 Design Ideas"></td>
+                    <td><div class="cs_table_property min-w-xs items-start"><img class="flex-none" src="assets/img/post_img_4.jpg" alt=""><div><a class="block mb-4 text-heading leading-[1.4] hover:text-chart rtl:mb-4" href="dashboard-edit-post.html"><b>Small Apartment, Big Style: 7 Design Ideas</b></a><span class="leading-[1.4]"><i class="fa-regular fa-calendar"></i> Edited 27 Nov 2026</span></div></div></td>
+                    <td>Tips</td>
+                    <td>–</td>
+                    <td>–</td>
+                    <td><span class="cs_status cs_neutral"><i class="fa-solid fa-file-pen"></i>Draft</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="blog-details.html" aria-label="View Small Apartment, Big Style: 7 Design Ideas"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-post.html" aria-label="Edit Small Apartment, Big Style: 7 Design Ideas"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Small Apartment, Big Style: 7 Design Ideas"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Published">
+                    <td><input type="checkbox" aria-label="Select Why Location Still Matters Most When Buying"></td>
+                    <td><div class="cs_table_property min-w-xs items-start"><img class="flex-none" src="assets/img/post_img_5.jpg" alt=""><div><a class="block mb-4 text-heading leading-[1.4] hover:text-chart rtl:mb-4" href="dashboard-edit-post.html"><b>Why Location Still Matters Most When Buying</b></a><span class="leading-[1.4]"><i class="fa-regular fa-calendar"></i> 29 Jan 2024</span></div></div></td>
+                    <td>Property</td>
+                    <td>6,245</td>
+                    <td>31</td>
+                    <td><span class="cs_status cs_good"><i class="fa-solid fa-circle-check"></i>Published</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="blog-details.html" aria-label="View Why Location Still Matters Most When Buying"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-post.html" aria-label="Edit Why Location Still Matters Most When Buying"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Why Location Still Matters Most When Buying"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                  <tr data-status="Draft">
+                    <td><input type="checkbox" aria-label="Select Co-living vs Renting Alone: The Real Costs"></td>
+                    <td><div class="cs_table_property min-w-xs items-start"><img class="flex-none" src="assets/img/post_img_6.jpg" alt=""><div><a class="block mb-4 text-heading leading-[1.4] hover:text-chart rtl:mb-4" href="dashboard-edit-post.html"><b>Co-living vs Renting Alone: The Real Costs</b></a><span class="leading-[1.4]"><i class="fa-regular fa-calendar"></i> Edited 24 Nov 2026</span></div></div></td>
+                    <td>Finance</td>
+                    <td>–</td>
+                    <td>–</td>
+                    <td><span class="cs_status cs_neutral"><i class="fa-solid fa-file-pen"></i>Draft</span></td>
+                    <td><div class="cs_row_actions">
+                      <a href="blog-details.html" aria-label="View Co-living vs Renting Alone: The Real Costs"><i class="fa-solid fa-eye"></i></a>
+                      <a href="dashboard-edit-post.html" aria-label="Edit Co-living vs Renting Alone: The Real Costs"><i class="fa-solid fa-pen"></i></a>
+                      <button type="button" class="cs_row_delete cs_danger" aria-label="Delete Co-living vs Renting Alone: The Real Costs"><i class="fa-solid fa-trash-can"></i></button>
+                    </div></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="flex justify-between items-center flex-wrap gap-16 mt-24">
+              <span class="text-14">Showing 1–8 of 8 posts</span>
+            </div>
+          </div>
+        </main>
+        <footer class="p-[20px_30px] text-[14px] [border-top:1px_solid_rgba(99,99,99,0.12)]">© 2026 Dreamwell. All rights reserved.</footer>
+      </div>
+    </div>
+    <!-- End Dashboard -->
+    <!-- Start Scroll To Top Button -->
+    <button type="button" class="cs_scrolltop_btn not-print:flex items-center justify-center rounded-[50%] text-accent">
+      <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 15 15">
+        <path fill="currentColor" fill-rule="evenodd" d="M7.146 2.146a.5.5 0 0 1 .708 0l4 4a.5.5 0 0 1-.708.708L8 3.707V12.5a.5.5 0 0 1-1 0V3.707L3.854 6.854a.5.5 0 1 1-.708-.708z" clip-rule="evenodd"/>
+      </svg>
+    </button>
+    <!-- End Scroll To Top Button -->
+    <!-- Script -->
+    <script src="assets/js/lenis.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

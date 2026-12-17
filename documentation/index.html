@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Documentation for the Dreamwell real estate HTML template: setup, customization and deployment.">
+  <meta name="keywords"
+    content="documentation, setup guide, customization, real estate, real estate template, property, html template, tailwind css, dreamwell">
+  <meta name="author" content="Laralink">
+  <!-- Critical inline script-->
+  <script>try { if (localStorage.getItem("dreamwell_theme") === "dark") document.documentElement.setAttribute("data-theme", "dark") } catch (e) { }</script>
+  <link rel="icon" href="assets/img/favicon.svg">
+  <title>Documentation | Dreamwell – Real Estate Agency & Property Listing Tailwind CSS Template | Laralink</title>
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <link rel="stylesheet" href="assets/css/doc.css">
+</head>
+
+<body class="doc_body">
+  <header class="doc_header">
+    <div class="doc_header_in">
+      <button type="button" class="doc_menu_btn" aria-label="Open contents" aria-expanded="false"
+        aria-controls="doc_sidebar"><i class="fa-solid fa-bars"></i></button>
+      <a href="#intro" class="doc_brand" aria-label="Dreamwell documentation home">
+        <img src="assets/img/logo.svg" alt="Dreamwell">
+      </a>
+      <span class="doc_version">v1.0.0</span>
+      <div class="doc_header_actions">
+        <button type="button" class="cs_theme_toggle" aria-label="Switch to dark mode" aria-pressed="false"><i
+            class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+      </div>
+    </div>
+  </header>
+  <div class="doc_overlay"></div>
+
+  <div class="doc_layout">
+    <aside class="doc_sidebar" id="doc_sidebar">
+      <label class="doc_search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="search" placeholder="Search the docs  ( / )" aria-label="Search the documentation">
+      </label>
+      <nav class="doc_nav" aria-label="Documentation">
+        <div class="doc_nav_group">
+          <h2 class="doc_nav_title">Getting started</h2>
+          <ul>
+            <li><a href="#intro" class="active"><i class="fa-solid fa-house"></i>Introduction</a></li>
+            <li><a href="#start"><i class="fa-solid fa-rocket"></i>Quick Start</a></li>
+            <li><a href="#structure"><i class="fa-solid fa-folder-tree"></i>Folder Structure</a></li>
+            <li><a href="#pages"><i class="fa-solid fa-file-lines"></i>Pages</a></li>
+          </ul>
+        </div>
+        <div class="doc_nav_group">
+          <h2 class="doc_nav_title">Customize</h2>
+          <ul>
+            <li><a href="#colors"><i class="fa-solid fa-palette"></i>Colors & Fonts</a></li>
+            <li><a href="#headers"><i class="fa-solid fa-window-maximize"></i>Headers, Menus & Footers</a></li>
+            <li><a href="#dark"><i class="fa-solid fa-moon"></i>Dark Mode</a></li>
+            <li><a href="#rtl"><i class="fa-solid fa-right-left"></i>RTL Support</a></li>
+            <li><a href="#maps"><i class="fa-solid fa-map-location-dot"></i>Maps</a></li>
+            <li><a href="#features"><i class="fa-solid fa-code"></i>JavaScript Features</a></li>
+            <li><a href="#forms"><i class="fa-solid fa-envelope-open-text"></i>Forms</a></li>
+          </ul>
+        </div>
+        <div class="doc_nav_group">
+          <h2 class="doc_nav_title">Launch</h2>
+          <ul>
+            <li><a href="#deploy"><i class="fa-solid fa-cloud-arrow-up"></i>Deployment</a></li>
+            <li><a href="#server"><i class="fa-solid fa-server"></i>Server Settings</a></li>
+            <li><a href="#checklist"><i class="fa-solid fa-list-check"></i>Pre-launch Checklist</a></li>
+          </ul>
+        </div>
+        <div class="doc_nav_group">
+          <h2 class="doc_nav_title">More</h2>
+          <ul>
+            <li><a href="#credits"><i class="fa-solid fa-award"></i>Credits</a></li>
+            <li><a href="#changelog"><i class="fa-solid fa-clock-rotate-left"></i>Changelog</a></li>
+            <li><a href="#support"><i class="fa-solid fa-life-ring"></i>Support</a></li>
+          </ul>
+        </div>
+        <p class="doc_nav_empty">No matching topics.</p>
+      </nav>
+    </aside>
+
+    <main class="doc_content">
+      <div class="doc_content_in">
+
+        <section id="intro" class="doc_section">
+          <div class="doc_hero">
+            <h1 class="cs_semibold">Dreamwell Documentation</h1>
+            <p>Everything you need to set up, customize and publish your real estate website built with Dreamwell.</p>
+            <ul class="doc_hero_stats">
+              <li><b>49</b> HTML pages</li>
+              <li><b>6</b> home pages</li>
+              <li><b>14</b> dashboard pages</li>
+              <li>Light & dark</li>
+              <li>RTL ready</li>
+              <li>No jQuery</li>
+            </ul>
+          </div>
+          <span class="doc_eyebrow">Introduction</span>
+          <h2 class="cs_semibold">Welcome</h2>
+          <p>Thank you for choosing <b>Dreamwell</b>, a real estate HTML template for agencies, brokers, property
+            portals, rental and co-living businesses, and single-property websites.</p>
+          <ul>
+            <li>49 HTML pages, each one RTL-ready with a single attribute</li>
+            <li>6 home pages: Real Estate Agency, Property Listings, Property Marketplace, Map Search, Single Property,
+              Rentals & Co-living</li>
+            <li>7 listing layouts, including half-map pages with live price pins</li>
+            <li>4 property detail layouts</li>
+            <li>4 header styles (classic, top bar, side menu, floating), 4 footer layouts and mega menus for Home and
+              Listing</li>
+            <li>14-page dashboard with charts, a listing wizard, messages, billing, agent and blog management, plus a
+              printable invoice</li>
+            <li>Light & dark mode, RTL support, Tailwind CSS v4, vanilla JavaScript (no jQuery)</li>
+            <li>Working favourites, property compare, mortgage & affordability calculators</li>
+          </ul>
+        </section>
+
+        <section id="start" class="doc_section">
+          <span class="doc_eyebrow">Getting started</span>
+          <h2 class="cs_semibold">Quick Start</h2>
+          <p>The template works straight away: open <code>index.html</code> in your browser, or upload the files to your
+            web server (see <a href="#deploy">Deployment</a>).</p>
+          <h3>Editing styles with Tailwind CSS (optional)</h3>
+          <p>The pages use one compiled stylesheet, <code>assets/css/style.css</code>. It is built with <a
+              href="https://tailwindcss.com/">Tailwind CSS v4</a> from one source file, <code>src/input.css</code>. To
+            change styles, install <a href="https://nodejs.org/">Node.js</a> (version 20 or newer), then run these
+            commands in the template folder:</p>
+          <div class="doc_code">
+            <div class="doc_code_head"><span>Terminal</span><button type="button" class="doc_copy"><i
+                  class="fa-regular fa-copy"></i> Copy</button></div>
+            <pre><code>npm install      <span class="c"># install the build tools once</span>
+npm run dev      <span class="c"># rebuild assets/css/style.css on every change</span>
+npm run build    <span class="c"># write a ready-to-upload copy of the site to live/</span>
+npm run preview  <span class="c"># serve live/ locally</span></code></pre>
+          </div>
+          <h3>How the styles are organised</h3>
+          <p>Most styling is done with Tailwind utility classes right in the HTML (<code>flex</code>,
+            <code>mb-20</code>, <code>text-heading</code>, <code>lg:w-1/2</code> …), including responsive, hover,
+            dark-mode and RTL differences (<code>max-lg:text-[18px]</code>, <code>hover:text-accent</code>,
+            <code>dark:hover:bg-snow</code>, <code>rtl:mr-0</code>). The spacing scale is 1px, so <code>mb-20</code> is
+            20px.</p>
+          <p>Shared building blocks keep a <code>cs_*</code> class: buttons, cards, section headings, headers, footers,
+            form fields and anything <code>main.js</code> works with (sliders, tabs, favourites, maps …). They are
+            defined once with <code>@apply</code> in <code>src/input.css</code>, so a change there updates every page.
+            Use a <code>cs_*</code> class when you want that shared look; for anything specific to one page, add utility
+            classes to the markup.</p>
+          <div class="doc_note"><i class="fa-solid fa-circle-info"></i>
+            <p>Edit <code>src/input.css</code>, not <code>assets/css/style.css</code>: the CSS file is overwritten on
+              every build. Tailwind only generates the classes it finds in the <code>*.html</code> pages and
+              <code>assets/js/main.js</code>, so keep <code>npm run dev</code> running while you add classes.</p>
+          </div>
+        </section>
+
+        <section id="structure" class="doc_section">
+          <span class="doc_eyebrow">Getting started</span>
+          <h2 class="cs_semibold">Folder Structure</h2>
+          <div class="doc_code doc_tree">
+            <div class="doc_code_head"><span>dreamwell/</span></div>
+            <pre><code>dreamwell/
+├── *.html                 <span class="c">49 pages</span>
+├── src/
+│   └── input.css          <span class="c">the only CSS source: design tokens (@theme), components, dark & RTL</span>
+├── assets/
+│   ├── css/
+│   │   ├── style.css      <span class="c">compiled stylesheet, the only one the pages link (do not edit)</span>
+│   │   └── *.min.css      <span class="c">plugin CSS, bundled into style.css at build time</span>
+│   ├── js/
+│   │   ├── theme.js       <span class="c">applies the saved dark mode / RTL choice before the first paint</span>
+│   │   ├── main.js        <span class="c">all template scripts (numbered sections)</span>
+│   │   └── *.min.js       <span class="c">vendor libraries (each page links only the ones it uses)</span>
+│   ├── fonts/             <span class="c">Golos Text, Inter and Font Awesome (self-hosted, woff2 only) + licences</span>
+│   └── img/               <span class="c">demo images and icons</span>
+└── package.json           <span class="c">build scripts (only needed to change styles)</span></code></pre>
+          </div>
+        </section>
+
+        <section id="pages" class="doc_section">
+          <span class="doc_eyebrow">Getting started</span>
+          <h2 class="cs_semibold">Pages</h2>
+          <div class="doc_table_wrap">
+            <table class="doc_table">
+              <thead>
+                <tr>
+                  <th>Group</th>
+                  <th>Files</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Home</td>
+                  <td><code>index.html</code> (Real Estate Agency), <code>home-v2.html</code> (Property Listings),
+                    <code>home-v3.html</code> (Property Marketplace), <code>home-v4.html</code> (Map Search),
+                    <code>home-v5.html</code> (Single Property), <code>home-v6.html</code> (Rentals & Co-living)</td>
+                </tr>
+                <tr>
+                  <td>Listing</td>
+                  <td><code>property-grid.html</code>, <code>property-grid-right.html</code>,
+                    <code>property-grid-full.html</code>, <code>property-list.html</code>,
+                    <code>property-map.html</code>, <code>property-half-map.html</code>,
+                    <code>property-half-map-list.html</code>, <code>compare.html</code></td>
+                </tr>
+                <tr>
+                  <td>Property details</td>
+                  <td><code>property-details.html</code>, <code>property-details-v2.html</code>,
+                    <code>property-details-v3.html</code>, <code>property-details-v4.html</code></td>
+                </tr>
+                <tr>
+                  <td>Agents</td>
+                  <td><code>agents.html</code>, <code>agent-details.html</code></td>
+                </tr>
+                <tr>
+                  <td>Dashboard</td>
+                  <td><code>dashboard.html</code>, <code>dashboard-properties.html</code>,
+                    <code>dashboard-add-property.html</code>, <code>dashboard-agents.html</code>,
+                    <code>dashboard-add-agent.html</code>, <code>dashboard-edit-agent.html</code>,
+                    <code>dashboard-posts.html</code>, <code>dashboard-add-post.html</code>,
+                    <code>dashboard-edit-post.html</code>, <code>dashboard-messages.html</code>,
+                    <code>dashboard-favorites.html</code>, <code>dashboard-reviews.html</code>,
+                    <code>dashboard-packages.html</code>, <code>dashboard-profile.html</code> and
+                    <code>invoice.html</code></td>
+                </tr>
+                <tr>
+                  <td>Pages</td>
+                  <td><code>about.html</code>, <code>pricing.html</code>, <code>faq.html</code>,
+                    <code>testimonials.html</code>, <code>contact.html</code>, <code>terms.html</code>,
+                    <code>privacy.html</code>, <code>404.html</code>, <code>coming-soon.html</code></td>
+                </tr>
+                <tr>
+                  <td>Account</td>
+                  <td><code>login.html</code>, <code>sign-up.html</code>, <code>forgot-password.html</code></td>
+                </tr>
+                <tr>
+                  <td>Blog</td>
+                  <td><code>blog.html</code>, <code>blog-details.html</code></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="colors" class="doc_section">
+          <span class="doc_eyebrow">Customize</span>
+          <h2 class="cs_semibold">Colors & Fonts</h2>
+          <p>All colours and fonts are design tokens in the <code>@theme</code> block at the top of
+            <code>src/input.css</code> (THEME section). Each token is both a CSS variable and a Tailwind class:
+            <code>--color-accent</code> gives <code>text-accent</code>, <code>bg-accent</code>,
+            <code>border-accent</code>. Change a value and rebuild:</p>
+          <div class="doc_code">
+            <div class="doc_code_head"><span>src/input.css</span><button type="button" class="doc_copy"><i
+                  class="fa-regular fa-copy"></i> Copy</button></div>
+            <pre><code>@theme static {
+  --color-accent: #19cf79;      <span class="c">/* buttons, links, highlights */</span>
+  --color-heading: #152046;     <span class="c">/* headings and dark text */</span>
+  --color-body: #636363;        <span class="c">/* paragraph text */</span>
+  --color-light-gray: #f5f5f5;
+  --color-surface: #fff;        <span class="c">/* cards and panels */</span>
+  --color-dark: #152046;        <span class="c">/* footer, banners, dashboard sidebar */</span>
+}
+@theme {
+  --font-heading: "Golos Text", sans-serif;
+  --font-body: "Inter", sans-serif;
+}</code></pre>
+          </div>
+          <p>The fonts are self-hosted: the <code>woff2</code> files are in <code>assets/fonts/</code> and are declared
+            with <code>@font-face</code> in the SELF-HOSTED FONTS section of <code>src/input.css</code>. No request goes
+            to Google Fonts. To use another font, add its <code>woff2</code> files and <code>@font-face</code> rules,
+            change <code>--font-heading</code> / <code>--font-body</code>, and update the font
+            <code>&lt;link rel="preload"&gt;</code> lines in each page’s <code>&lt;head&gt;</code>.</p>
+          <p>Chart marks use <code>--color-chart</code>. It is a deeper step of the brand green, so it stays visible on
+            white (at least 3:1 contrast).</p>
+        </section>
+
+        <section id="headers" class="doc_section">
+          <span class="doc_eyebrow">Customize</span>
+          <h2 class="cs_semibold">Headers, Menus & Footers</h2>
+          <p>There are four header styles and four footer styles. Copy the <code>&lt;header&gt;</code> (and the spacer
+            <code>&lt;div&gt;</code> right after it) or the <code>&lt;footer&gt;</code> from the page that uses the
+            style you want. Styles live in the HEADER and FOOTER sections of <code>src/input.css</code>.</p>
+          <ul>
+            <li><strong>Header 1</strong> (classic) – <code>cs_site_header cs_style_1</code>. Used on most pages.</li>
+            <li><strong>Header 2</strong> (top bar) – add <code>cs_header_topbar</code>. A contact strip with language
+              and currency selects sits above a centred menu and folds away when you scroll. Use
+              <code>&lt;div class="cs_header_topbar_spacer"&gt;</code> after it. See <code>home-v4.html</code>.</li>
+            <li><strong>Header 3</strong> (side menu) – add <code>cs_header_side</code>. The bar shows only the logo,
+              contact and buttons; the <code>.cs_side_toggle</code> button opens the <code>#cs_side_header</code> panel
+              (its id goes in the button’s <code>aria-controls</code>). The panel closes on Escape, the overlay or any
+              link, and keeps keyboard focus inside while open. See <code>home-v5.html</code>.</li>
+            <li><strong>Header 4</strong> (floating) – add <code>cs_header_floating</code>. A rounded bar set away from
+              the top edge. See <code>home-v6.html</code>.</li>
+            <li><strong>Mega menus</strong> – the Home and Listing items use
+              <code>&lt;li class="menu-item-has-children cs_has_mega"&gt;</code> with a <code>.cs_mega_menu</code>
+              panel. Demo thumbnails use <code>data-mega-src</code>, so they load only after the page has loaded or on
+              first hover. On tablets and phones the panel folds into the normal slide-down menu.</li>
+            <li><strong>Saved-homes counter</strong> – any element with <code>data-wishlist-badge</code> shows the
+              number of saved favourites.</li>
+            <li><strong>Footers</strong> – <code>cs_footer cs_style_1</code> (classic), <code>cs_style_2</code>
+              (newsletter band + five columns, Home V4), <code>cs_style_3</code> (centred contact footer, Home V5) and
+              <code>cs_style_4</code> (city links, app buttons and a support card, Home V6). All four use the same text
+              styles.</li>
+          </ul>
+        </section>
+
+        <section id="dark" class="doc_section">
+          <span class="doc_eyebrow">Customize</span>
+          <h2 class="cs_semibold">Dark Mode</h2>
+          <p>Every page has a sun/moon button. It adds <code>data-theme="dark"</code> to the <code>&lt;html&gt;</code>
+            element and remembers the choice in <code>localStorage</code> (key <code>dreamwell_theme</code>). A small
+            script, <code>assets/js/theme.js</code>, loaded in each page’s <code>&lt;head&gt;</code> (without
+            <code>defer</code>) applies the saved mode before the page is drawn, so there is no flash of the wrong
+            colours. It is the only script in <code>&lt;head&gt;</code>; all other JavaScript loads at the bottom of
+            <code>&lt;body&gt;</code>.</p>
+          <ul>
+            <li>The dark colour tokens are in the BASE section of <code>src/input.css</code>
+              (<code>:root[data-theme="dark"]</code>); the tweaks for shared components (shadows, map tiles, dropdowns,
+              form controls) are in the DARK MODE section. Colour utilities such as <code>bg-surface</code>,
+              <code>text-heading</code> and <code>text-body</code> switch by themselves, because their tokens change in
+              dark mode. For the few page-specific exceptions, use the <code>dark:</code> variant in the markup, for
+              example <code>dark:hover:bg-snow</code>.</li>
+            <li>The toggle button itself is styled in the THEME TOGGLE section.</li>
+            <li>To make dark the default, add <code>data-theme="dark"</code> to <code>&lt;html&gt;</code> and remove the
+              head script.</li>
+            <li>To remove dark mode, delete the toggle buttons and the head script.</li>
+          </ul>
+        </section>
+
+        <section id="rtl" class="doc_section">
+          <span class="doc_eyebrow">Customize</span>
+          <h2 class="cs_semibold">RTL Support</h2>
+          <p>Every page switches to right-to-left when the <code>&lt;html&gt;</code> tag has a <code>dir="rtl"</code>
+            attribute. No extra stylesheet, build step or page copy is needed:</p>
+          <div class="doc_code">
+            <div class="doc_code_head"><span>HTML</span><button type="button" class="doc_copy"><i
+                  class="fa-regular fa-copy"></i> Copy</button></div>
+            <pre><code>&lt;html lang="ar" dir="rtl"&gt;</code></pre>
+          </div>
+          <ul>
+            <li>RTL rules for shared components live in the RTL section of <code>src/input.css</code>, compiled into
+              <code>style.css</code>. They are scoped with <code>:where([dir="rtl"])</code>, so they keep the same
+              specificity as the rules they mirror. Page-specific RTL differences are <code>rtl:</code> utilities in the
+              markup.</li>
+            <li>In the markup, use Tailwind’s logical utilities (<code>ms-*</code>, <code>me-*</code>,
+              <code>ps-*</code>, <code>pe-*</code>, <code>text-start</code>/<code>text-end</code>,
+              <code>inset-s-*</code>/<code>inset-e-*</code>, <code>rounded-s-*</code>/<code>rounded-e-*</code>): they
+              flip by themselves in RTL. For a one-off difference, use the <code>rtl:</code> variant, for example
+              <code>rtl:rotate-180</code>.</li>
+            <li>Arrows and chevrons flip; prices, phone numbers and table figures stay left-to-right inside RTL text.
+            </li>
+            <li>When you add a new shared component with left/right values, put its RTL rules in the RTL section: mirror
+              each left/right value and reset the original side. In the markup, prefer the logical utilities above, so
+              no RTL rule is needed.</li>
+            <li><b>Demo switch:</b> the "RTL Version" item in the Pages menu (any link with
+              <code>data-dir-toggle</code>) flips the direction, saves it in <code>localStorage</code> (key
+              <code>dreamwell_dir</code>) and reloads, so sliders start in the right direction. For a live RTL site,
+              hard-code <code>dir="rtl"</code> and remove the menu item.</li>
+          </ul>
+          <div class="doc_note"><i class="fa-solid fa-circle-info"></i>
+            <p>Translate your page text when you switch a page to RTL. The demo pages use English, so punctuation at the
+              end of a sentence appears on the left in RTL mode; that is expected for English text.</p>
+          </div>
+        </section>
+
+        <section id="maps" class="doc_section">
+          <span class="doc_eyebrow">Customize</span>
+          <h2 class="cs_semibold">Maps</h2>
+          <p>Maps use <a href="https://leafletjs.com/">Leaflet</a> (included locally) and need no API key. Leaflet’s CSS
+            is already bundled into <code>style.css</code>; add the Leaflet script to a page, then add a map element:
+          </p>
+          <div class="doc_code">
+            <div class="doc_code_head"><span>HTML</span><button type="button" class="doc_copy"><i
+                  class="fa-regular fa-copy"></i> Copy</button></div>
+            <pre><code>&lt;script src="assets/js/leaflet.min.js"&gt;&lt;/script&gt;  <span class="c">&lt;!-- before main.js --&gt;</span>
+
+&lt;div class="cs_leaflet_map" id="my_map"
+     data-lat="40.73" data-lng="-73.97" data-zoom="12"
+     data-source="#my_map_data"&gt;&lt;/div&gt;
+
+<span class="c">&lt;!-- at the bottom of &lt;body&gt;, before main.js --&gt;</span>
+&lt;script type="application/json" id="my_map_data"&gt;
+  [{ "lat": 40.78, "lng": -73.97, "price": "$1.2M",
+     "title": "Riverside Duplex", "img": "assets/img/card_img_3.jpg",
+     "url": "property-details.html", "meta": "4 beds · 3 baths" }]
+&lt;/script&gt;</code></pre>
+          </div>
+          <div class="doc_table_wrap">
+            <table class="doc_table">
+              <thead>
+                <tr>
+                  <th>Attribute</th>
+                  <th>What it does</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>data-single="true"</code></td>
+                  <td>Shows one house pin at the map centre (property pages).</td>
+                </tr>
+                <tr>
+                  <td><code>data-picker</code></td>
+                  <td>Lets the user click or drag a pin and fills inputs named <code>lat</code> and <code>lng</code>
+                    (add-property wizard).</td>
+                </tr>
+                <tr>
+                  <td><code>data-tiles="URL"</code></td>
+                  <td>Uses another tile provider, e.g.
+                    <code>https://api.maptiler.com/maps/streets/{z}/{x}/{y}.png?key=YOUR_KEY</code>.</td>
+                </tr>
+                <tr>
+                  <td><code>data-map</code> + <code>data-marker</code></td>
+                  <td>On a list wrapper (<code>data-map="#my_map"</code>) and its cards (<code>data-marker="0"</code>):
+                    hovering a card highlights its pin and the other way round.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="doc_note warn"><i class="fa-solid fa-triangle-exclamation"></i>
+            <p>The demo uses free OpenStreetMap tiles. Their <a
+                href="https://operations.osmfoundation.org/policies/tiles/">usage policy</a> does not allow heavy
+              traffic. For a busy live website, use a tile provider such as MapTiler, Stadia Maps or Mapbox with
+              <code>data-tiles</code>.</p>
+          </div>
+        </section>
+
+        <section id="features" class="doc_section">
+          <span class="doc_eyebrow">Customize</span>
+          <h2 class="cs_semibold">JavaScript Features</h2>
+          <p>All scripts are in <code>assets/js/main.js</code>, split into numbered sections listed at the top of the
+            file. Features turn on automatically when their HTML is on the page.</p>
+          <div class="doc_note"><i class="fa-solid fa-circle-info"></i>
+            <p>Each page loads only the plugin scripts it uses. When you add one of these features to a page, add its
+              script anywhere before <code>main.js</code>: sliders – <code>swiper.min.js</code>; image gallery –
+              <code>glightbox.min.js</code>; price range – <code>nouislider.min.js</code>; <code>cs_custom_select</code>
+              dropdowns – <code>tom-select.min.js</code>; <code>data-aos</code> animations – <code>aos.min.js</code>;
+              date fields – <code>flatpickr.min.js</code>; maps – <code>leaflet.min.js</code>; post editor –
+              <code>quill.min.js</code>. Their CSS is already in <code>style.css</code>.</p>
+          </div>
+          <div class="doc_table_wrap">
+            <table class="doc_table">
+              <thead>
+                <tr>
+                  <th>Feature</th>
+                  <th>How to use it</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Favourites</td>
+                  <td>The heart button <code>.cs_heart_icon</code> on property cards saves to <code>localStorage</code>
+                    (<code>dreamwell_wishlist</code>). <code>dashboard-favorites.html</code> lists them.</td>
+                </tr>
+                <tr>
+                  <td>Compare</td>
+                  <td>The <code>.cs_compare_btn</code> button on cards adds up to 4 properties
+                    (<code>dreamwell_compare</code>). <code>compare.html</code> shows them side by side.</td>
+                </tr>
+                <tr>
+                  <td>Mortgage calculator</td>
+                  <td>Any <code>.cs_mortgage_calculation_form</code> with inputs named <code>total</code>,
+                    <code>downpayment</code>, <code>interest</code>, <code>loan</code>, <code>partytax</code>,
+                    <code>insurance</code>.</td>
+                </tr>
+                <tr>
+                  <td>Affordability</td>
+                  <td><code>.cs_afford</code> with range inputs named <code>income</code>, <code>debts</code>,
+                    <code>down</code>, <code>rate</code>.</td>
+                </tr>
+                <tr>
+                  <td>Custom select</td>
+                  <td>Add <code>cs_custom_select</code> to a <code>&lt;select&gt;</code> for the styled dropdown; add
+                    <code>data-search="true"</code> for a search box. Add <code>cs_field</code> too for a full-width
+                    form field.</td>
+                </tr>
+                <tr>
+                  <td>Filter drawer</td>
+                  <td>A button with <code>data-filter-drawer-open</code> opens <code>.cs_filter_drawer</code>; elements
+                    with <code>data-filter-drawer-close</code> close it (see <code>property-grid-full.html</code>).</td>
+                </tr>
+                <tr>
+                  <td>Tabs</td>
+                  <td>Wrapper <code>data-tabs</code>; buttons <code>data-tab="#panel_id"</code>; panels get the class
+                    <code>active</code>.</td>
+                </tr>
+                <tr>
+                  <td>Filter chips</td>
+                  <td><code>data-filter-group data-filter-target="#list"</code> on the chips,
+                    <code>data-filter="value"</code> on each chip, <code>data-filter-item data-cat="value"</code> on
+                    items.</td>
+                </tr>
+                <tr>
+                  <td>Line chart</td>
+                  <td>
+                    <code>&lt;div class="cs_chart" data-line-chart data-values="10,20,…" data-labels="Jan,Feb,…" data-name="Views"&gt;</code>.
+                    Add a <code>.cs_table_view_toggle</code> button in the same card for an accessible table view.</td>
+                </tr>
+                <tr>
+                  <td>Countdown</td>
+                  <td><code>.cs_countdown</code> with <code>data-date="2027-03-01"</code> or
+                    <code>data-days="45"</code>.</td>
+                </tr>
+                <tr>
+                  <td>Scroll spy</td>
+                  <td>Add <code>data-scrollspy</code> to a nav of <code>#anchor</code> links.</td>
+                </tr>
+                <tr>
+                  <td>Language & currency</td>
+                  <td><code>&lt;select data-lang-switch&gt;</code> and <code>&lt;select data-currency-switch&gt;</code>
+                    in the top bar (Header 2). The Arabic option switches the demo to RTL; the others are placeholders
+                    for your own translations and price conversion. See <a href="#headers">Headers, Menus & Footers</a>
+                    for the side menu, mega menus and saved-homes counter.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="forms" class="doc_section">
+          <span class="doc_eyebrow">Customize</span>
+          <h2 class="cs_semibold">Forms</h2>
+          <p>This is an HTML template, so forms do not send email or save data by themselves. Forms with
+            <code>data-demo-form="Message"</code> show a confirmation message so the demo feels complete. To make a form
+            work:</p>
+          <ol class="doc_steps">
+            <li><b>Remove the demo attribute</b>Delete <code>data-demo-form</code> from the <code>&lt;form&gt;</code>
+              tag.</li>
+            <li><b>Point it at a backend</b>Set the form’s <code>action</code> and <code>method</code> to your backend
+              script or a form service (for example Formspree, Basin or Netlify Forms).</li>
+            <li><b>Name every field</b>Give every input, select and textarea a <code>name</code> attribute so its value
+              is sent.</li>
+          </ol>
+        </section>
+
+        <section id="deploy" class="doc_section">
+          <span class="doc_eyebrow">Launch</span>
+          <h2 class="cs_semibold">Deployment</h2>
+          <p>Dreamwell is a static website: plain HTML, CSS, JavaScript and images. It runs on any web host without a
+            database, PHP or Node.js on the server.</p>
+
+          <h3>1. Prepare the files</h3>
+          <ol class="doc_steps">
+            <li><b>Build the site</b>Run <code>npm run build</code>. It compiles a fresh <code>style.css</code> and
+              writes everything the browser needs (pages and <code>assets/</code>) to the <code>live/</code> folder,
+              without the build-only files. If you never changed styles, you can skip this and upload the files listed
+              below.</li>
+            <li><b>Finish the checklist</b>Replace the demo content and connect your forms (see the <a
+                href="#checklist">Pre-launch Checklist</a>).</li>
+            <li><b>Collect what to upload</b>Upload only the files the browser needs, as listed below.</li>
+          </ol>
+          <div class="doc_table_wrap">
+            <table class="doc_table">
+              <thead>
+                <tr>
+                  <th>File / folder</th>
+                  <th>Upload?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>*.html</code></td>
+                  <td><b>Yes.</b> All the pages you use. You can delete pages you don’t need, but remove their menu
+                    links too.</td>
+                </tr>
+                <tr>
+                  <td><code>assets/css</code>, <code>assets/js</code>, <code>assets/fonts</code>,
+                    <code>assets/img</code></td>
+                  <td><b>Yes.</b> Required by every page.</td>
+                </tr>
+                <tr>
+                  <td><code>src/</code>, <code>assets/css/*.min.css</code></td>
+                  <td>No. Build input only: the plugin CSS is already inside <code>style.css</code>.</td>
+                </tr>
+                <tr>
+                  <td><code>node_modules/</code>, <code>package.json</code>, <code>package-lock.json</code></td>
+                  <td>No. Build tools only.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>2. Choose where to host</h3>
+          <div class="doc_cards">
+            <div class="doc_card">
+              <div class="doc_card_icon"><i class="fa-solid fa-server"></i></div>
+              <h4>Shared hosting / cPanel</h4>
+              <p>Open the <b>File Manager</b> (or connect with an FTP app such as FileZilla) and upload the files
+                <b>inside</b> the template folder into <code>public_html</code>. <code>index.html</code> becomes your
+                home page.</p>
+            </div>
+            <div class="doc_card">
+              <div class="doc_card_icon"><i class="fa-solid fa-cloud"></i></div>
+              <h4>Netlify</h4>
+              <p>Drag the folder onto <a href="https://app.netlify.com/drop">app.netlify.com/drop</a> for an instant
+                site. For Git deploys, set the build command to <code>npm run build</code> and the publish directory to
+                <code>live</code>.</p>
+            </div>
+            <div class="doc_card">
+              <div class="doc_card_icon"><i class="fa-solid fa-play"></i></div>
+              <h4>Vercel</h4>
+              <p>Import your Git repository, choose the <b>Other</b> framework preset, set the build command to
+                <code>npm run build</code> and the output directory to <code>live</code>.</p>
+            </div>
+            <div class="doc_card">
+              <div class="doc_card_icon"><i class="fa-brands fa-github"></i></div>
+              <h4>GitHub Pages</h4>
+              <p>Push the files to a repository, then open <b>Settings → Pages</b> and deploy from your main branch,
+                root folder. Pages doesn’t run npm, so commit the compiled <code>assets/css/style.css</code> (remove it
+                from <code>.gitignore</code> first), or push the contents of <code>live/</code> instead.</p>
+            </div>
+          </div>
+          <div class="doc_note"><i class="fa-solid fa-folder-open"></i>
+            <p><b>Subfolders work too.</b> Every link and asset path is relative, so you can publish the site at
+              <code>example.com/</code> or inside a folder such as <code>example.com/realestate/</code> without changing
+              any code.</p>
+          </div>
+
+          <h3>3. Connect your domain and HTTPS</h3>
+          <ol class="doc_steps">
+            <li><b>Point the domain</b>Add your domain in the hosting panel and update its DNS records as your host
+              explains (usually an <code>A</code> record or a <code>CNAME</code>).</li>
+            <li><b>Turn on HTTPS</b>Enable the free SSL certificate (Let’s Encrypt / AutoSSL on cPanel; automatic on
+              Netlify, Vercel and GitHub Pages). Then force HTTPS (see <a href="#server">Server Settings</a>).</li>
+            <li><b>Test the live site</b>Open a few pages on a phone and a desktop, try the menu, dark mode, sliders,
+              maps and forms, and visit a wrong URL to check the 404 page.</li>
+          </ol>
+
+          <h3>Updating the site later</h3>
+          <p>Edit the files locally, run <code>npm run build</code> if you changed styles, then upload only the changed
+            files. Git-based hosts (Netlify, Vercel, GitHub Pages) redeploy automatically when you push.</p>
+          <div class="doc_note warn"><i class="fa-solid fa-triangle-exclamation"></i>
+            <p>After an update, visitors may still see old CSS or JavaScript from their browser cache. Add a version to
+              the file link, for example <code>style.css?v=2</code>, each time you change it.</p>
+          </div>
+        </section>
+
+        <section id="server" class="doc_section">
+          <span class="doc_eyebrow">Launch</span>
+          <h2 class="cs_semibold">Server Settings</h2>
+          <p>These settings are optional but recommended. Netlify, Vercel and GitHub Pages already handle HTTPS,
+            compression and the <code>404.html</code> page for you.</p>
+
+          <h3>Apache (most shared hosting)</h3>
+          <p>Create a file named <code>.htaccess</code> next to <code>index.html</code>:</p>
+          <div class="doc_code">
+            <div class="doc_code_head"><span>.htaccess</span><button type="button" class="doc_copy"><i
+                  class="fa-regular fa-copy"></i> Copy</button></div>
+            <pre><code><span class="c"># Custom 404 page</span>
+ErrorDocument 404 /404.html
+
+<span class="c"># Force HTTPS</span>
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+<span class="c"># Compress text files</span>
+&lt;IfModule mod_deflate.c&gt;
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml
+&lt;/IfModule&gt;
+
+<span class="c"># Cache images, fonts, CSS and JS</span>
+&lt;IfModule mod_expires.c&gt;
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+&lt;/IfModule&gt;</code></pre>
+          </div>
+
+          <h3>Nginx</h3>
+          <div class="doc_code">
+            <div class="doc_code_head"><span>nginx.conf (server block)</span><button type="button" class="doc_copy"><i
+                  class="fa-regular fa-copy"></i> Copy</button></div>
+            <pre><code>root /var/www/dreamwell;
+index index.html;
+error_page 404 /404.html;
+
+gzip on;
+gzip_types text/css application/javascript image/svg+xml;
+
+location ~* \.(jpg|jpeg|png|svg|webp|woff2)$ {
+  expires 30d;
+}</code></pre>
+          </div>
+          <div class="doc_note"><i class="fa-solid fa-lightbulb"></i>
+            <p>The 404 page uses relative asset paths. If it shows without styles at a deep URL (such as
+              <code>/a/b/missing</code>), add <code>&lt;base href="/"&gt;</code> at the top of the
+              <code>&lt;head&gt;</code> in <code>404.html</code>, or <code>&lt;base href="/realestate/"&gt;</code> if
+              the site lives in a subfolder.</p>
+          </div>
+        </section>
+
+        <section id="checklist" class="doc_section">
+          <span class="doc_eyebrow">Launch</span>
+          <h2 class="cs_semibold">Pre-launch Checklist</h2>
+          <ul class="doc_checklist">
+            <li>Replace the logo (<code>assets/img/logo.svg</code>) and favicon
+              (<code>assets/img/icons/favicon.svg</code>).</li>
+            <li>Replace all demo photos, property data, names, phone numbers and email addresses with your own.</li>
+            <li>Update each page’s <code>&lt;title&gt;</code> and <code>&lt;meta name="description"&gt;</code>.</li>
+            <li>Connect every form to your backend or form service and remove <code>data-demo-form</code> (see <a
+                href="#forms">Forms</a>).</li>
+            <li>Switch the maps to a production tile provider if you expect a lot of traffic (see <a
+                href="#maps">Maps</a>).</li>
+            <li>Remove the "RTL Version" menu item, or hard-code <code>dir="rtl"</code> for an RTL site.</li>
+            <li>Delete the pages and menu links you don’t need.</li>
+            <li>Check the footer copyright year and your social media links.</li>
+            <li>Test on mobile, tablet and desktop, in light and dark mode.</li>
+          </ul>
+          <div class="doc_note danger"><i class="fa-solid fa-shield-halved"></i>
+            <p><b>The dashboard pages are front-end designs only.</b> They have no login protection and do not save
+              data. Before you publish them for real users, connect them to a backend with authentication, or leave them
+              off your live server.</p>
+          </div>
+        </section>
+
+        <section id="credits" class="doc_section">
+          <span class="doc_eyebrow">More</span>
+          <h2 class="cs_semibold">Credits</h2>
+          <div class="doc_table_wrap">
+            <table class="doc_table">
+              <thead>
+                <tr>
+                  <th>Resource</th>
+                  <th>License</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><a href="https://tailwindcss.com/">Tailwind CSS 4</a></td>
+                  <td>MIT (build tool only)</td>
+                </tr>
+                <tr>
+                  <td><a href="https://swiperjs.com/">Swiper 11</a></td>
+                  <td>MIT</td>
+                </tr>
+                <tr>
+                  <td><a href="https://leafletjs.com/">Leaflet 1.9.4</a></td>
+                  <td>BSD-2-Clause</td>
+                </tr>
+                <tr>
+                  <td><a href="https://tom-select.js.org/">Tom Select 2.7</a></td>
+                  <td>Apache-2.0</td>
+                </tr>
+                <tr>
+                  <td><a href="https://biati-digital.github.io/glightbox/">GLightbox 3.3</a></td>
+                  <td>MIT</td>
+                </tr>
+                <tr>
+                  <td><a href="https://refreshless.com/nouislider/">noUiSlider</a></td>
+                  <td>MIT</td>
+                </tr>
+                <tr>
+                  <td><a href="https://michalsnik.github.io/aos/">AOS</a></td>
+                  <td>MIT</td>
+                </tr>
+                <tr>
+                  <td><a href="https://lenis.darkroom.engineering/">Lenis 1.3</a></td>
+                  <td>MIT</td>
+                </tr>
+                <tr>
+                  <td><a href="https://quilljs.com/">Quill 2.0.3</a></td>
+                  <td>BSD-3-Clause</td>
+                </tr>
+                <tr>
+                  <td><a href="https://flatpickr.js.org/">flatpickr 4.6.13</a></td>
+                  <td>MIT</td>
+                </tr>
+                <tr>
+                  <td><a href="https://fontawesome.com/">Font Awesome Free 6.6</a></td>
+                  <td>Icons CC BY 4.0, fonts SIL OFL 1.1, code MIT (<code>assets/fonts/LICENSE-fontawesome.txt</code>)
+                  </td>
+                </tr>
+                <tr>
+                  <td><a href="https://fonts.google.com/specimen/Golos+Text">Golos Text</a> & <a
+                      href="https://rsms.me/inter/">Inter</a></td>
+                  <td>SIL OFL 1.1 (<code>assets/fonts/OFL-golos-text.txt</code>,
+                    <code>assets/fonts/OFL-inter.txt</code>)</td>
+                </tr>
+                <tr>
+                  <td><a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> data</td>
+                  <td>ODbL – keep the attribution visible on maps</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="doc_note"><i class="fa-solid fa-image"></i>
+            <p>Demo photos are for preview only. Replace them with your own images before you publish your website.</p>
+          </div>
+        </section>
+
+        <section id="changelog" class="doc_section">
+          <span class="doc_eyebrow">More</span>
+          <h2 class="cs_semibold">Changelog</h2>
+          <h3>Version 1.0.0 – Initial release</h3>
+          <ul>
+            <li>49 HTML pages</li>
+            <li>6 home page layouts</li>
+            <li>7 property listing layouts</li>
+            <li>4 property details layouts</li>
+            <li>14-page user dashboard</li>
+            <li>4 header styles &amp; 4 footer layouts</li>
+            <li>Mega menus</li>
+            <li>Dark mode</li>
+            <li>RTL support</li>
+            <li>Interactive Leaflet maps</li>
+            <li>Favourites &amp; property compare</li>
+            <li>Mortgage &amp; affordability calculators</li>
+            <li>Built with Tailwind CSS v4</li>
+            <li>Vanilla JavaScript – no jQuery</li>
+            <li>Self-hosted fonts</li>
+            <li>Fully responsive</li>
+            <li>Detailed documentation</li>
+          </ul>
+        </section>
+
+        <section id="support" class="doc_section">
+          <span class="doc_eyebrow">More</span>
+          <h2 class="cs_semibold">Support</h2>
+          <p>If you have a question that this guide doesn’t answer, we’re happy to help. Please follow these two steps:
+          </p>
+          <ol class="doc_steps">
+            <li><b>Create a support ticket</b>Open a ticket at <a href="https://support.laralink.com/" target="_blank"
+                rel="noopener">support.laralink.com</a>. Include the page name, what you expected to happen, and a short
+              description or screenshot of the problem.</li>
+            <li><b>Send us an email</b>Then email <a href="mailto:laralink007@gmail.com">laralink007@gmail.com</a> with
+              your ticket number in the subject line, so we can find your ticket quickly.</li>
+          </ol>
+        </section>
+
+        <footer class="doc_footer">Dreamwell – Real Estate Agency & Property Listing Tailwind CSS Template · Version
+          1.0.0</footer>
+      </div>
+    </main>
+  </div>
+
+  <script src="assets/js/doc.js"></script>
+</body>
+
+</html>

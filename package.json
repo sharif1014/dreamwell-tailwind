@@ -1,0 +1,23 @@
+{
+  "name": "dreamwell-tailwind",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dreamwell – Real Estate Website HTML Template (Tailwind CSS v4)",
+  "author": "Laralink",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --minify --watch",
+    "build": "node -e \"const fs=require('fs'),d='live',skip=['style.css','.min.css'];fs.rmSync(d,{recursive:true,force:true});fs.cpSync('assets',d+'/assets',{recursive:true,filter:s=>(!skip.some(x=>s.endsWith(x))||!/[\\\\/]css[\\\\/]/.test(s))&&!/[\\\\/]img-TF([\\\\/]|$)/.test(s)});fs.readdirSync('.').filter(f=>f.endsWith('.html')&&f!=='desc.html').forEach(f=>fs.copyFileSync(f,d+'/'+f));['landing','documentation'].filter(f=>fs.existsSync(f)).forEach(f=>fs.cpSync(f,d+'/'+f,{recursive:true}))\" && tailwindcss -i ./src/input.css -o ./live/assets/css/style.css --minify",
+    "preview": "serve live"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "serve": "^14.2.8",
+    "tailwindcss": "^4.3.5"
+  }
+}

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+  <head>
+    <!-- Meta Tags -->
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="List a new property in four easy steps.">
+    <meta name="keywords" content="dashboard, add property, submit listing, property form, real estate, real estate template, property, html template, tailwind css, dreamwell">
+    <meta name="author" content="Laralink">
+    <!-- Site Title -->
+    <title>Add Property | Dreamwell – Real Estate Agency & Property Listing Tailwind CSS Template | Laralink</title>
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/icons/favicon.svg">
+    <!-- Preload fonts -->
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/golos-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- Tailwind Generated CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Theme and direction before the first paint -->
+    <script src="assets/js/theme.js"></script>
+  </head>
+  <body>
+    <!-- Start Preloader -->
+    <div class="cs_preloader not-print:flex items-center justify-center">
+      <div class="cs_preloader_in flex items-center justify-center rounded-[50%]">
+        <span class="flex items-center justify-center bg-surface text-accent">
+          <img src="assets/img/icons/preloader_icon.svg" alt="Dreamwell logo" width="50" height="50">
+        </span>
+      </div>
+    </div>
+    <!-- End Preloader -->
+    <!-- Start Dashboard -->
+    <div class="cs_dash">
+      <aside class="cs_dash_sidebar" aria-label="Dashboard navigation">
+        <a href="index.html" class="cs_dash_logo" aria-label="Back to Dreamwell home"><img src="assets/img/logo.svg" alt="Dreamwell"></a>
+        <button type="button" class="cs_dash_close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+        <p class="cs_dash_label">Main</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard.html"><i class="fa-solid fa-chart-pie"></i>Overview</a></li>
+          <li><a href="dashboard-properties.html"><i class="fa-solid fa-building"></i>My Properties<span class="cs_dash_badge">12</span></a></li>
+          <li><a href="dashboard-add-property.html" class="active" aria-current="page"><i class="fa-solid fa-circle-plus"></i>Add Property</a></li>
+          <li><a href="dashboard-messages.html"><i class="fa-solid fa-comments"></i>Messages<span class="cs_dash_badge">3</span></a></li>
+          <li><a href="dashboard-favorites.html"><i class="fa-solid fa-heart"></i>Favourites</a></li>
+          <li><a href="dashboard-reviews.html"><i class="fa-solid fa-star"></i>Reviews</a></li>
+        </ul>
+        <p class="cs_dash_label">Agents</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard-agents.html"><i class="fa-solid fa-user-tie"></i>All Agents<span class="cs_dash_badge">8</span></a></li>
+          <li><a href="dashboard-add-agent.html"><i class="fa-solid fa-user-plus"></i>Add Agent</a></li>
+        </ul>
+        <p class="cs_dash_label">Blog</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard-posts.html"><i class="fa-solid fa-newspaper"></i>Blog Posts<span class="cs_dash_badge">8</span></a></li>
+          <li><a href="dashboard-add-post.html"><i class="fa-solid fa-pen-nib"></i>Add Post</a></li>
+        </ul>
+        <p class="cs_dash_label">Account</p>
+        <ul class="cs_dash_nav">
+          <li><a href="dashboard-packages.html"><i class="fa-solid fa-credit-card"></i>Plan & Billing</a></li>
+          <li><a href="dashboard-profile.html"><i class="fa-solid fa-user-gear"></i>Profile Settings</a></li>
+          <li><a href="index.html"><i class="fa-solid fa-arrow-up-right-from-square"></i>Back to Website</a></li>
+          <li><a href="login.html"><i class="fa-solid fa-right-from-bracket"></i>Log Out</a></li>
+        </ul>
+        <div class="cs_dash_upgrade">
+          <b>Professional plan</b>
+          <span class="text-14">12 of 25 listings used</span>
+          <div class="cs_usage_track mt-8 mb-16"><span class="w-[48%]"></span></div>
+          <a href="pricing.html" class="cs_btn cs_style_1 not-hover:bg-accent not-hover:text-white font-medium rounded-7 w-full"><span class="cs_btn_text">Upgrade Plan</span></a>
+        </div>
+      </aside>
+      <div class="cs_dash_overlay"></div>
+      <div class="cs_dash_main">
+        <header class="cs_dash_topbar">
+          <button type="button" class="cs_dash_toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+          <h1 class="cs_dash_title font-semibold">Add New Property</h1>
+          <form class="cs_dash_search" role="search" action="dashboard-properties.html">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" placeholder="Search listings, leads…" aria-label="Search dashboard">
+          </form>
+          <div class="cs_dash_actions">
+            <button type="button" class="cs_theme_toggle" aria-label="Switch to dark mode" aria-pressed="false"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+            <a href="dashboard-add-property.html" class="cs_btn cs_style_1 not-hover:bg-accent not-hover:text-white font-medium rounded-7 cs_hide_sm"><span class="cs_btn_icon"><i class="fa-solid fa-plus"></i></span><span class="cs_btn_text">Add Property</span></a>
+            <div class="cs_dropdown">
+              <button type="button" class="cs_icon_btn" data-dropdown aria-label="Notifications"><i class="fa-regular fa-bell"></i><span class="cs_dot"></span></button>
+              <div class="cs_dropdown_menu">
+                <div class="cs_dropdown_head">Notifications <a href="#" class="text-14 p-0 text-chart">Mark all read</a></div>
+                <a href="dashboard-messages.html"><i class="fa-solid fa-comment"></i><span>New message from Sophia<small>“Is the villa still available?” · 5 min ago</small></span></a>
+                <a href="dashboard-properties.html"><i class="fa-solid fa-circle-check"></i><span>Listing approved<small>Riverside Loft Studio is now live · 1 h ago</small></span></a>
+                <a href="dashboard-reviews.html"><i class="fa-solid fa-star"></i><span>New 5-star review<small>Marcus reviewed Beach View Villa · 3 h ago</small></span></a>
+              </div>
+            </div>
+            <div class="cs_dropdown">
+              <button type="button" class="cs_user_btn" data-dropdown aria-label="Account menu"><img src="assets/img/team_1.jpg" alt="Amanda Jones"><span class="cs_user_status" aria-hidden="true"></span></button>
+              <div class="cs_dropdown_menu cs_small cs_user_menu">
+                <div class="cs_user_menu_head">
+                  <img src="assets/img/team_1.jpg" alt="">
+                  <div><b>Amanda Jones</b><small>Senior Listing Agent</small></div>
+                </div>
+                <a href="dashboard-profile.html"><i class="fa-solid fa-user"></i>My Profile</a>
+                <a href="dashboard-packages.html"><i class="fa-solid fa-credit-card"></i>Billing</a>
+                <a href="agent-details.html"><i class="fa-solid fa-eye"></i>Public Profile</a>
+                <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i>Log Out</a>
+              </div>
+            </div>
+          </div>
+        </header>
+        <main class="cs_dash_content">
+          <form class="cs_wizard" novalidate onsubmit="return false">
+            <ol class="cs_wizard_steps list-none mt-0 ml-0 mr-0 p-0 ps-0">
+              <li data-step="1"><span>1</span><div><b>Basic info</b><small>Title, type & price</small></div></li>
+              <li data-step="2"><span>2</span><div><b>Location</b><small>Address & map pin</small></div></li>
+              <li data-step="3"><span>3</span><div><b>Photos & media</b><small>Images, video, plan</small></div></li>
+              <li data-step="4"><span>4</span><div><b>Details</b><small>Rooms & amenities</small></div></li>
+            </ol>
+            <div class="cs_dash_card">
+              <div class="cs_wizard_panel">
+                <h2 class="text-24 max-md:text-[20px] font-semibold mb-20">Basic information</h2>
+                <div class="flex flex-wrap -mx-12 gap-y-20">
+                  <div class="max-w-full shrink-0 px-12 flex-none w-full"><label class="block font-medium text-heading mb-8" for="ap_title">Property title *</label><input id="ap_title" class="cs_field" placeholder="e.g. Sunny 3-bedroom house with garden" required></div>
+                  <div class="max-w-full shrink-0 px-12 flex-none w-full"><label class="block font-medium text-heading mb-8" for="ap_desc">Description</label><textarea id="ap_desc" class="cs_field" placeholder="What makes this home special?"></textarea></div>
+                  <div class="w-full max-w-full shrink-0 px-12 md:flex-none md:w-1/3"><label class="block font-medium text-heading mb-8" for="ap_type">Type *</label><select id="ap_type" class="cs_field cs_custom_select" required><option value="">Select type</option><option>House</option><option>Apartment</option><option>Villa</option><option>Townhouse</option><option>Office</option></select></div>
+                  <div class="w-full max-w-full shrink-0 px-12 md:flex-none md:w-1/3"><label class="block font-medium text-heading mb-8" for="ap_status">Status</label><select id="ap_status" class="cs_field cs_custom_select"><option>For sale</option><option>For rent</option></select></div>
+                  <div class="w-full max-w-full shrink-0 px-12 md:flex-none md:w-1/3"><label class="block font-medium text-heading mb-8" for="ap_price">Price (USD) *</label><input id="ap_price" type="number" min="0" class="cs_field" placeholder="450000" required></div>
+                  <div class="w-full max-w-full shrink-0 px-12 md:flex-none md:w-1/2"><label class="block font-medium text-heading mb-8" for="ap_agent">Assign agent *</label><select id="ap_agent" class="cs_field cs_custom_select" data-search="true" required><option value="">Select an agent</option><option value="team_1">Amanda Jones – Realtor, New York</option><option value="team_2">Benedict Lin – Broker, London</option><option value="team_3">Charlotte Kobe – Broker, California</option><option value="team_4">Damian Angelo – Real Estate Agent, Chicago</option><option value="team_6">Felix Morgan – Real Estate Agent, California</option></select><small class="text-12">This agent is shown as the contact on the listing.</small></div>
+                  <div class="w-full max-w-full shrink-0 px-12 md:flex-none md:w-1/2"><label class="block font-medium text-heading mb-8" for="ap_publish">Publishing</label><select id="ap_publish" class="cs_field cs_custom_select"><option>Publish immediately</option><option>Save as pending review</option><option>Save as draft</option></select></div>
+                </div>
+              </div>
+              <div class="cs_wizard_panel">
+                <h2 class="text-24 max-md:text-[20px] font-semibold mb-20">Location</h2>
+                <div class="flex flex-wrap -mx-12 gap-y-20">
+                  <div class="w-full max-w-full shrink-0 px-12 md:flex-none md:w-2/3"><label class="block font-medium text-heading mb-8" for="ap_address">Street address *</label><input id="ap_address" class="cs_field" placeholder="482 5th Street" required></div>
+                  <div class="w-full max-w-full shrink-0 px-12 md:flex-none md:w-1/3"><label class="block font-medium text-heading mb-8" for="ap_zip">ZIP code</label><input id="ap_zip" class="cs_field" placeholder="11215"></div>
+                  <div class="w-full max-w-full shrink-0 px-12 md:flex-none md:w-1/2"><label class="block font-medium text-heading mb-8" for="ap_city">City *</label><input id="ap_city" class="cs_field" placeholder="Brooklyn" required></div>
+                  <div class="w-full max-w-full shrink-0 px-12 md:flex-none md:w-1/2"><label class="block font-medium text-heading mb-8" for="ap_country">Country</label><input id="ap_country" class="cs_field" value="United States"></div>
+                  <div class="max-w-full shrink-0 px-12 flex-none w-full">
+                    <p class="block font-medium text-heading mb-8">Pin the exact location <span class="text-14 text-body">— click the map or drag the pin</span></p>
+                    <div class="cs_leaflet_map h-320 min-h-320" data-picker data-lat="40.6681" data-lng="-73.9806" data-zoom="14" role="region" aria-label="Map to choose the property location"></div>
+                  </div>
+                  <div class="w-full max-w-full shrink-0 px-12 md:flex-none md:w-1/2"><label class="block font-medium text-heading mb-8" for="ap_lat">Latitude</label><input id="ap_lat" name="lat" class="cs_field" readonly></div>
+                  <div class="w-full max-w-full shrink-0 px-12 md:flex-none md:w-1/2"><label class="block font-medium text-heading mb-8" for="ap_lng">Longitude</label><input id="ap_lng" name="lng" class="cs_field" readonly></div>
+                </div>
+              </div>
+              <div class="cs_wizard_panel">
+                <h2 class="text-24 max-md:text-[20px] font-semibold mb-20">Photos & media</h2>
+                <label class="cs_upload">
+                  <input type="file" accept="image/*" multiple aria-label="Upload photos">
+                  <i class="fa-solid fa-cloud-arrow-up"></i>
+                  <b class="text-heading">Drag photos here or click to upload</b>
+                  <span class="text-14">JPG or PNG, up to 10 MB each. The first photo becomes the cover.</span>
+                </label>
+                <div class="cs_upload_previews">
+                  <figure><img src="assets/img/card_img_3.jpg" alt="Front view"><button type="button" aria-label="Remove photo"><i class="fa-solid fa-xmark"></i></button><figcaption>Cover</figcaption></figure>
+                  <figure><img src="assets/img/card_img_2.jpg" alt="Living room"><button type="button" aria-label="Remove photo"><i class="fa-solid fa-xmark"></i></button><figcaption hidden>Cover</figcaption></figure>
+                </div>
+                <div class="flex flex-wrap -mx-12 gap-y-20 mt-16">
+                  <div class="w-full max-w-full shrink-0 px-12 md:flex-none md:w-1/2"><label class="block font-medium text-heading mb-8" for="ap_video">Video URL</label><input id="ap_video" type="url" class="cs_field" placeholder="https://youtube.com/…"></div>
+                  <div class="w-full max-w-full shrink-0 px-12 md:flex-none md:w-1/2"><label class="block font-medium text-heading mb-8" for="ap_tour">3D tour URL</label><input id="ap_tour" type="url" class="cs_field" placeholder="https://my.matterport.com/…"></div>
+                </div>
+              </div>
+              <div class="cs_wizard_panel">
+                <h2 class="text-24 max-md:text-[20px] font-semibold mb-20">Details & amenities</h2>
+                <div class="flex flex-wrap -mx-12 gap-y-20 mb-30">
+                  <div class="max-w-full shrink-0 px-12 md:flex-none md:w-1/4 flex-none w-1/2"><label class="block font-medium text-heading mb-8" for="ap_beds">Bedrooms</label><input id="ap_beds" type="number" min="0" class="cs_field" value="3"></div>
+                  <div class="max-w-full shrink-0 px-12 md:flex-none md:w-1/4 flex-none w-1/2"><label class="block font-medium text-heading mb-8" for="ap_baths">Bathrooms</label><input id="ap_baths" type="number" min="0" class="cs_field" value="2"></div>
+                  <div class="max-w-full shrink-0 px-12 md:flex-none md:w-1/4 flex-none w-1/2"><label class="block font-medium text-heading mb-8" for="ap_area">Area (sqft)</label><input id="ap_area" type="number" min="0" class="cs_field" value="1567"></div>
+                  <div class="max-w-full shrink-0 px-12 md:flex-none md:w-1/4 flex-none w-1/2"><label class="block font-medium text-heading mb-8" for="ap_year">Year built</label><input id="ap_year" type="number" class="cs_field" value="2018"></div>
+                </div>
+                <p class="block font-medium text-heading mb-8">Amenities</p>
+                <div class="cs_check_grid mb-30"><label><input type="checkbox" checked>Air conditioning</label><label><input type="checkbox" checked>Swimming pool</label><label><input type="checkbox" checked>Garden</label><label><input type="checkbox">Gym</label><label><input type="checkbox">Parking</label><label><input type="checkbox">Balcony</label><label><input type="checkbox">Fireplace</label><label><input type="checkbox">Laundry room</label><label><input type="checkbox">Security system</label><label><input type="checkbox">Elevator</label><label><input type="checkbox">Pets allowed</label><label><input type="checkbox">Furnished</label></div>
+                <div class="grid grid-cols-[220px_1fr] gap-24 items-center p-20 rounded-16 bg-light-gray max-sm:grid-cols-[1fr]">
+                  <img class="w-full rounded-12" src="assets/img/card_img_3.jpg" alt="Listing preview">
+                  <div>
+                    <span class="cs_status cs_warning mb-10"><i class="fa-solid fa-clock"></i>Will be reviewed within 24 h</span>
+                    <h3 class="text-20 max-lg:text-[18px] font-semibold font-body mb-6">Ready to publish?</h3>
+                    <p class="mb-0">Our team checks every listing before it goes live. You’ll get an email as soon as it’s approved.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flex justify-between gap-12 mt-26 pt-22 [border-top:1px_solid_rgba(99,99,99,0.12)]">
+                <button type="button" class="cs_btn cs_style_1 cs_type_1 not-hover:text-accent font-medium rounded-7" data-wizard-prev><span class="cs_btn_icon"><i class="fa-solid fa-arrow-left"></i></span><span class="cs_btn_text">Back</span></button>
+                <button type="button" class="cs_btn cs_style_1 not-hover:bg-accent not-hover:text-white font-medium rounded-7" data-wizard-next><span class="cs_btn_text">Continue</span><span class="cs_btn_icon"><i class="fa-solid fa-arrow-right"></i></span></button>
+              </div>
+            </div>
+          </form>
+        </main>
+        <footer class="p-[20px_30px] text-[14px] [border-top:1px_solid_rgba(99,99,99,0.12)]">© 2026 Dreamwell. All rights reserved.</footer>
+      </div>
+    </div>
+    <!-- End Dashboard -->
+    <!-- Start Scroll To Top Button -->
+    <button type="button" class="cs_scrolltop_btn not-print:flex items-center justify-center rounded-[50%] text-accent">
+      <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 15 15">
+        <path fill="currentColor" fill-rule="evenodd" d="M7.146 2.146a.5.5 0 0 1 .708 0l4 4a.5.5 0 0 1-.708.708L8 3.707V12.5a.5.5 0 0 1-1 0V3.707L3.854 6.854a.5.5 0 1 1-.708-.708z" clip-rule="evenodd"/>
+      </svg>
+    </button>
+    <!-- End Scroll To Top Button -->
+    <!-- Script -->
+    <script src="assets/js/tom-select.min.js"></script>
+    <script src="assets/js/lenis.min.js"></script>
+    <script src="assets/js/leaflet.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

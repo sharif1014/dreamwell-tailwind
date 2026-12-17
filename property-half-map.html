@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+  <head>
+    <!-- Meta Tags -->
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Search properties with a sticky map and a scrolling grid of homes.">
+    <meta name="keywords" content="half map, property grid, map search, real estate, real estate template, property, html template, tailwind css, dreamwell">
+    <meta name="author" content="Laralink">
+    <!-- Site Title -->
+    <title>Half Map – Grid | Dreamwell – Real Estate Agency & Property Listing Tailwind CSS Template | Laralink</title>
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/icons/favicon.svg">
+    <!-- Preload fonts -->
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/golos-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- Tailwind Generated CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Theme and direction before the first paint -->
+    <script src="assets/js/theme.js"></script>
+  </head>
+  <body>
+    <!-- Start Preloader -->
+    <div class="cs_preloader not-print:flex items-center justify-center">
+      <div class="cs_preloader_in flex items-center justify-center rounded-[50%]">
+        <span class="flex items-center justify-center bg-surface text-accent">
+          <img src="assets/img/icons/preloader_icon.svg" alt="Dreamwell logo" width="50" height="50">
+        </span>
+      </div>
+    </div>
+    <!-- End Preloader -->
+    <!-- Start Header Section -->
+    <header class="cs_site_header cs_style_1 cs_sticky_header">
+      <div class="cs_main_header">
+        <div class="container">
+          <div class="cs_main_header_in">
+            <div class="cs_main_header_left">
+              <a class="cs_site_branding" href="index.html" aria-label="Click to visit home page"><img src="assets/img/logo.svg" alt="Logo"></a>
+              <nav class="cs_nav text-heading">
+                <ul class="cs_nav_list">
+                  <li class="menu-item-has-children cs_has_mega">
+                    <a href="index.html" aria-label="Home">Home</a>
+                    <div class="cs_mega_menu cs_mega_homes">
+                      <div class="cs_mega_intro">
+                        <span class="cs_mega_count">06</span>
+                        <h3>Homepages for every kind of property business</h3>
+                        <p>Agency, marketplace, map search, a single home or rentals – start from the one closest to yours.</p>
+                      </div>
+                      <ul class="cs_mega_demos">
+                        <li>
+                          <a href="index.html" aria-label="Click to visit Real Estate Agency home page">
+                            <span class="cs_mega_thumb">
+                              <img src="assets/img/menu/placeholder.gif" data-mega-src="assets/img/menu/home-1.jpg" alt="" width="360" height="600">
+                            </span>
+                            <span class="cs_mega_label">
+                              <span>Real Estate Agency</span>
+                              <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="home-v2.html" aria-label="Click to visit Property Listings home page">
+                            <span class="cs_mega_thumb">
+                              <img src="assets/img/menu/placeholder.gif" data-mega-src="assets/img/menu/home-2.jpg" alt="" width="360" height="600">
+                            </span>
+                            <span class="cs_mega_label">
+                              <span>Property Listings</span>
+                              <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="home-v3.html" aria-label="Click to visit Property Marketplace home page">
+                            <span class="cs_mega_thumb">
+                              <img src="assets/img/menu/placeholder.gif" data-mega-src="assets/img/menu/home-3.jpg" alt="" width="360" height="600">
+                            </span>
+                            <span class="cs_mega_label">
+                              <span>Property Marketplace</span>
+                              <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="home-v4.html" aria-label="Click to visit Map Search home page">
+                            <span class="cs_mega_thumb">
+                              <img src="assets/img/menu/placeholder.gif" data-mega-src="assets/img/menu/home-4.jpg" alt="" width="360" height="600">
+                            </span>
+                            <span class="cs_mega_label">
+                              <span>Map Search<span class="inline-block p-[4px_8px] ms-8 rounded-30 bg-accent text-white text-[11px] font-semibold leading-none tracking-[0.02em] align-middle">New</span></span>
+                              <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="home-v5.html" aria-label="Click to visit Single Property home page">
+                            <span class="cs_mega_thumb">
+                              <img src="assets/img/menu/placeholder.gif" data-mega-src="assets/img/menu/home-5.jpg" alt="" width="360" height="600">
+                            </span>
+                            <span class="cs_mega_label">
+                              <span>Single Property<span class="inline-block p-[4px_8px] ms-8 rounded-30 bg-accent text-white text-[11px] font-semibold leading-none tracking-[0.02em] align-middle">New</span></span>
+                              <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="home-v6.html" aria-label="Click to visit Rentals and Co-living home page">
+                            <span class="cs_mega_thumb">
+                              <img src="assets/img/menu/placeholder.gif" data-mega-src="assets/img/menu/home-6.jpg" alt="" width="360" height="600">
+                            </span>
+                            <span class="cs_mega_label">
+                              <span>Rentals &amp; Co-living<span class="inline-block p-[4px_8px] ms-8 rounded-30 bg-accent text-white text-[11px] font-semibold leading-none tracking-[0.02em] align-middle">New</span></span>
+                              <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="menu-item-has-children cs_has_mega">
+                    <a href="property-grid.html">Listing</a>
+                    <div class="cs_mega_menu cs_mega_listing">
+                      <div class="cs_mega_links">
+                        <h4 class="cs_mega_title">Grid &amp; List</h4>
+                        <ul>
+                          <li><a href="property-grid.html"><i class="fa-solid fa-table-cells-large"></i>Property Grid View</a></li>
+                          <li><a href="property-list.html"><i class="fa-solid fa-list"></i>Property List View</a></li>
+                          <li><a href="property-grid-right.html"><i class="fa-solid fa-table-columns"></i>Grid – Right Sidebar</a></li>
+                          <li><a href="property-grid-full.html"><i class="fa-solid fa-table-cells"></i>Grid – Full Width</a></li>
+                        </ul>
+                      </div>
+                      <div class="cs_mega_links">
+                        <h4 class="cs_mega_title">Map Search</h4>
+                        <ul>
+                          <li><a href="property-map.html"><i class="fa-solid fa-map-location-dot"></i>Property Map View</a></li>
+                          <li><a href="property-half-map.html"><i class="fa-solid fa-map"></i>Half Map – Grid</a></li>
+                          <li><a href="property-half-map-list.html"><i class="fa-solid fa-route"></i>Half Map – List</a></li>
+                          <li><a href="compare.html"><i class="fa-solid fa-code-compare"></i>Compare Properties</a></li>
+                        </ul>
+                      </div>
+                      <div class="cs_mega_links">
+                        <h4 class="cs_mega_title">Property Details</h4>
+                        <ul>
+                          <li><a href="property-details.html"><i class="fa-solid fa-house"></i>Property Details V1</a></li>
+                          <li><a href="property-details-v2.html"><i class="fa-solid fa-building"></i>Property Details V2</a></li>
+                          <li><a href="property-details-v3.html"><i class="fa-solid fa-house-chimney"></i>Property Details V3</a></li>
+                          <li><a href="property-details-v4.html"><i class="fa-solid fa-hotel"></i>Property Details V4</a></li>
+                        </ul>
+                      </div>
+                      <a href="dashboard-add-property.html" class="cs_mega_promo" data-src="assets/img/card_img_20.jpg">
+                        <span>For owners</span>
+                        <strong>List your property in five minutes</strong>
+                        <p>Add photos, set a price and reach buyers today.</p>
+                        <em>Add a property <i class="fa-solid fa-arrow-right"></i></em>
+                      </a>
+                    </div>
+                  </li>
+                  <li class="menu-item-has-children">
+                    <a href="agents.html">Pages</a>
+                    <ul class="cs_menu_two_col">
+                      <li><a href="about.html" aria-label="Click to visit about page">About Us</a></li>
+                      <li><a href="agents.html" aria-label="Click to visit agents page">Our Agents</a></li>
+                      <li><a href="agent-details.html" aria-label="Click to visit agent details page">Agent Details</a></li>
+                      <li><a href="dashboard.html" aria-label="Click to visit user dashboard">User Dashboard</a></li>
+                      <li><a href="invoice.html" aria-label="Click to view invoice">Invoice</a></li>
+                      <li><a href="pricing.html" aria-label="Click to visit pricing page">Pricing Plans</a></li>
+                      <li><a href="faq.html" aria-label="Click to visit FAQ page">FAQ</a></li>
+                      <li><a href="testimonials.html" aria-label="Click to visit testimonials page">Testimonials</a></li>
+                      <li><a href="login.html" aria-label="Click to visit login page">Login</a></li>
+                      <li><a href="sign-up.html" aria-label="Click to visit sign up page">Sign Up</a></li>
+                      <li><a href="forgot-password.html" aria-label="Click to reset password">Forgot Password</a></li>
+                      <li><a href="terms.html" aria-label="Click to read terms">Terms & Conditions</a></li>
+                      <li><a href="privacy.html" aria-label="Click to read privacy policy">Privacy Policy</a></li>
+                      <li><a href="404.html" aria-label="Click to visit error page">404 Error</a></li>
+                      <li><a href="coming-soon.html" aria-label="Click to visit coming soon page">Coming Soon</a></li>
+                      <li><a href="#" data-dir-toggle aria-label="Switch text direction">RTL Version</a></li>
+                    </ul>
+                  </li>
+                  <li class="menu-item-has-children">
+                    <a href="blog.html">Blog</a>
+                    <ul>
+                      <li><a href="blog.html" aria-label="Click to visit all posts">Blog</a></li>
+                      <li><a href="blog-details.html" aria-label="Click to read post details">Blog Details</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="contact.html" aria-label="Click to visit contact page">Contact</a></li>
+                </ul>
+              </nav>
+            </div>
+            <div class="cs_main_header_right">
+              <button type="button" class="cs_theme_toggle" aria-label="Switch to dark mode" aria-pressed="false"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+              <a href="sign-up.html" aria-label="Sign In Button" class="cs_btn cs_style_1 not-hover:bg-accent text-15 font-medium not-hover:text-white rounded-7">
+              <span class="cs_btn_icon"><i class="fa-solid fa-circle-user"></i></span>
+              <span class="cs_btn_text">Sign In</span>
+              </a>
+              <a href="dashboard-add-property.html" aria-label="Add Property Button" class="cs_btn cs_style_1 cs_type_1 not-hover:text-accent text-15 font-medium rounded-7">
+              <span class="cs_btn_icon"><i class="fa-solid fa-circle-plus"></i></span>
+              <span class="cs_btn_text">Add Property</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="lg:h-116 max-lg:h-110"></div>
+    <!-- End Header Section -->
+    <!-- Start Half Map Section -->
+    <section class="cs_half_map">
+      <div class="sticky top-116 h-[calc(100vh-116px)] py-[0_20px] px-[20px_0] max-lg:relative max-lg:top-0 max-lg:order-0 max-lg:h-380 max-lg:p-[0_15px] rtl:p-[0_20px_20px_0] max-lg:rtl:p-[0_15px]">
+        <div class="cs_leaflet_map min-h-0 h-full" id="half_map" data-lat="40.73" data-lng="-73.97" data-zoom="12" data-source="#half_map_data" role="region" aria-label="Map of properties"></div>
+      </div>
+      <div class="p-[10px_40px_60px] max-lg:p-[30px_15px_60px]">
+          <div class="cs_half_map_head">
+            <div>
+              <h1 class="text-40 max-lg:text-[36px] font-semibold mb-4">Homes near New York</h1>
+              <p class="mb-0">Showing <b class="text-heading">15</b> of 200 homes · move the map to update</p>
+            </div>
+            <select aria-label="Sort properties" class="cs_custom_select">
+              <option>Newest first</option>
+              <option>Price: low to high</option>
+              <option>Price: high to low</option>
+              <option>Largest first</option>
+            </select>
+          </div>
+          <div class="flex items-center flex-wrap gap-10 mb-26">
+            <div class="cs_chips cs_type_1" data-choice role="group" aria-label="Listing status">
+              <button type="button" class="active">All</button>
+              <button type="button">For Sale</button>
+              <button type="button">For Rent</button>
+            </div>
+            <div class="cs_chips" data-choice role="group" aria-label="Bedrooms">
+              <button type="button" class="active">Any beds</button>
+              <button type="button">2+</button>
+              <button type="button">3+</button>
+            </div>
+          </div>
+        <h2 class="sr-only">Property listings</h2>
+        <div class="grid grid-cols-[repeat(2,1fr)] gap-20 max-2xl:grid-cols-[1fr] max-lg:grid-cols-[repeat(2,1fr)] max-md:grid-cols-[1fr]" data-map="#half_map">
+          <div data-marker="0"><div class="cs_card cs_style_1 cs_type_2 bg-surface rounded-15 relative">
+                  <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_thumbnail rounded-20">
+                  <img src="assets/img/card_img_1.jpg" alt="Card Image">
+                  </a>
+                  <div class="cs_card_content ps-0 pe-0">
+                    <div class="cs_card_text not-grid-view:mb-16">
+                      <h3 class="cs_card_title text-28 max-xl:text-[24px] font-semibold font-body mb-10"><a href="property-details.html" aria-label="Click to visit property details">Beach View Villa</a></h3>
+                      <p class="cs_card_subtitle text-14 mb-18">
+                        <i class="fa-solid fa-location-dot"></i>Denpasar, Bali, Indonesia
+                      </p>
+                      <ul class="cs_card_features_list list-none mb-0 ml-0 mr-0 p-0">
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bed_icon.svg" alt="" width="16" height="14">
+                          </span>
+                          3 beds
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/home_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          no garage
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bath_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          2 baths
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/squareft_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1,235 sqft
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="cs_card_btns_wrapper">
+                      <div class="cs_card_price rounded-10">
+                        <h4 class="cs_card_price_for text-16 font-normal font-body mb-0">For Rent</h4>
+                        <h3 class="cs_card_price_value text-24 max-md:text-[20px] font-semibold font-body mb-0">$1,900 <small>/month</small></h3>
+                      </div>
+                      <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_btn flex items-center justify-center bg-accent rounded-7">
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Heart button" class="cs_heart_icon flex items-center justify-center bg-surface text-accent rounded-[50%] absolute"><i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button type="button" aria-label="Add to compare" title="Add to compare" class="cs_compare_btn flex items-center justify-center not-[.active]:not-hover:bg-surface rounded-[50%] absolute"><i class="fa-solid fa-code-compare"></i></button>
+                </div></div>
+          <div data-marker="1"><div class="cs_card cs_style_1 cs_type_2 bg-surface rounded-15 relative">
+                  <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_thumbnail rounded-20">
+                  <img src="assets/img/card_img_2.jpg" alt="Card Image">
+                  </a>
+                  <div class="cs_card_content ps-0 pe-0">
+                    <div class="cs_card_text not-grid-view:mb-16">
+                      <h3 class="cs_card_title text-28 max-xl:text-[24px] font-semibold font-body mb-10"><a href="property-details.html" aria-label="Click to visit property details">Shangri la New Apartment Unit</a></h3>
+                      <p class="cs_card_subtitle text-14 mb-18">
+                        <i class="fa-solid fa-location-dot"></i>Bukit Merah, Central Area, Singapore
+                      </p>
+                      <ul class="cs_card_features_list list-none mb-0 ml-0 mr-0 p-0">
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bed_icon.svg" alt="" width="16" height="14">
+                          </span>
+                          2 beds
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/home_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          shared garage
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bath_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1 bath
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/squareft_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1,050 sqft
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="cs_card_btns_wrapper">
+                      <div class="cs_card_price rounded-10">
+                        <h4 class="cs_card_price_for text-16 font-normal font-body mb-0">For Rent</h4>
+                        <h3 class="cs_card_price_value text-24 max-md:text-[20px] font-semibold font-body mb-0">$1,500 <small>/month</small></h3>
+                      </div>
+                      <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_btn flex items-center justify-center bg-accent rounded-7">
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Heart button" class="cs_heart_icon flex items-center justify-center bg-surface text-accent rounded-[50%] absolute"><i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button type="button" aria-label="Add to compare" title="Add to compare" class="cs_compare_btn flex items-center justify-center not-[.active]:not-hover:bg-surface rounded-[50%] absolute"><i class="fa-solid fa-code-compare"></i></button>
+                </div></div>
+          <div data-marker="2"><div class="cs_card cs_style_1 cs_type_2 bg-surface rounded-15 relative">
+                  <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_thumbnail rounded-20">
+                  <img src="assets/img/card_img_3.jpg" alt="Card Image">
+                  </a>
+                  <div class="cs_card_content ps-0 pe-0">
+                    <div class="cs_card_text not-grid-view:mb-16">
+                      <h3 class="cs_card_title text-28 max-xl:text-[24px] font-semibold font-body mb-10"><a href="property-details.html" aria-label="Click to visit property details">Single Family Ranch House</a></h3>
+                      <p class="cs_card_subtitle text-14 mb-18">
+                        <i class="fa-solid fa-location-dot"></i>Brooklyn, New York, USA
+                      </p>
+                      <ul class="cs_card_features_list list-none mb-0 ml-0 mr-0 p-0">
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bed_icon.svg" alt="" width="16" height="14">
+                          </span>
+                          3 beds
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/home_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1 garage
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bath_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          2 baths
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/squareft_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1,567 sqft
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="cs_card_btns_wrapper">
+                      <div class="cs_card_price rounded-10">
+                        <h4 class="cs_card_price_for text-16 font-normal font-body mb-0">For Sale</h4>
+                        <h3 class="cs_card_price_value text-24 max-md:text-[20px] font-semibold font-body mb-0">$985,000</h3>
+                      </div>
+                      <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_btn flex items-center justify-center bg-accent rounded-7">
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Heart button" class="cs_heart_icon flex items-center justify-center bg-surface text-accent rounded-[50%] absolute"><i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button type="button" aria-label="Add to compare" title="Add to compare" class="cs_compare_btn flex items-center justify-center not-[.active]:not-hover:bg-surface rounded-[50%] absolute"><i class="fa-solid fa-code-compare"></i></button>
+                </div></div>
+          <div data-marker="3"><div class="cs_card cs_style_1 cs_type_2 bg-surface rounded-15 relative">
+                  <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_thumbnail rounded-20">
+                  <img src="assets/img/card_img_4.jpg" alt="Card Image">
+                  </a>
+                  <div class="cs_card_content ps-0 pe-0">
+                    <div class="cs_card_text not-grid-view:mb-16">
+                      <h3 class="cs_card_title text-28 max-xl:text-[24px] font-semibold font-body mb-10"><a href="property-details.html" aria-label="Click to visit property details">Northern Apartment</a></h3>
+                      <p class="cs_card_subtitle text-14 mb-18">
+                        <i class="fa-solid fa-location-dot"></i>Burbank, Los Angeles, USA
+                      </p>
+                      <ul class="cs_card_features_list list-none mb-0 ml-0 mr-0 p-0">
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bed_icon.svg" alt="" width="16" height="14">
+                          </span>
+                          2 beds
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/home_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1shared garage
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bath_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1 1/2 bath
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/squareft_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1,257 sqft
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="cs_card_btns_wrapper">
+                      <div class="cs_card_price rounded-10">
+                        <h4 class="cs_card_price_for text-16 font-normal font-body mb-0">For Sale</h4>
+                        <h3 class="cs_card_price_value text-24 max-md:text-[20px] font-semibold font-body mb-0">$653,000</h3>
+                      </div>
+                      <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_btn flex items-center justify-center bg-accent rounded-7">
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Heart button" class="cs_heart_icon flex items-center justify-center bg-surface text-accent rounded-[50%] absolute"><i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button type="button" aria-label="Add to compare" title="Add to compare" class="cs_compare_btn flex items-center justify-center not-[.active]:not-hover:bg-surface rounded-[50%] absolute"><i class="fa-solid fa-code-compare"></i></button>
+                </div></div>
+          <div data-marker="4"><div class="cs_card cs_style_1 cs_type_2 bg-surface rounded-15 relative">
+                  <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_thumbnail rounded-20">
+                  <img src="assets/img/card_img_21.jpg" alt="Card Image">
+                  </a>
+                  <div class="cs_card_content ps-0 pe-0">
+                    <div class="cs_card_text not-grid-view:mb-16">
+                      <h3 class="cs_card_title text-28 max-xl:text-[24px] font-semibold font-body mb-10"><a href="property-details.html" aria-label="Click to visit property details">The Cowboy Country House</a></h3>
+                      <p class="cs_card_subtitle text-14 mb-18">
+                        <i class="fa-solid fa-location-dot"></i>Florida, USA
+                      </p>
+                      <ul class="cs_card_features_list list-none mb-0 ml-0 mr-0 p-0">
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bed_icon.svg" alt="" width="16" height="14">
+                          </span>
+                          3 beds
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/home_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1 garage
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bath_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          2 baths
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/squareft_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1,890 sqft
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="cs_card_btns_wrapper">
+                      <div class="cs_card_price rounded-10">
+                        <h4 class="cs_card_price_for text-16 font-normal font-body mb-0">For Rent</h4>
+                        <h3 class="cs_card_price_value text-24 max-md:text-[20px] font-semibold font-body mb-0">$1,000 <small>/month</small></h3>
+                      </div>
+                      <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_btn flex items-center justify-center bg-accent rounded-7">
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Heart button" class="cs_heart_icon flex items-center justify-center bg-surface text-accent rounded-[50%] absolute"><i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button type="button" aria-label="Add to compare" title="Add to compare" class="cs_compare_btn flex items-center justify-center not-[.active]:not-hover:bg-surface rounded-[50%] absolute"><i class="fa-solid fa-code-compare"></i></button>
+                </div></div>
+          <div data-marker="5"><div class="cs_card cs_style_1 cs_type_2 bg-surface rounded-15 relative">
+                  <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_thumbnail rounded-20">
+                  <img src="assets/img/card_img_6.jpg" alt="Card Image">
+                  </a>
+                  <div class="cs_card_content ps-0 pe-0">
+                    <div class="cs_card_text not-grid-view:mb-16">
+                      <h3 class="cs_card_title text-28 max-xl:text-[24px] font-semibold font-body mb-10"><a href="property-details.html" aria-label="Click to visit property details">Blue Seagull Beach House</a></h3>
+                      <p class="cs_card_subtitle text-14 mb-18">
+                        <i class="fa-solid fa-location-dot"></i>Queensland, Australia
+                      </p>
+                      <ul class="cs_card_features_list list-none mb-0 ml-0 mr-0 p-0">
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bed_icon.svg" alt="" width="16" height="14">
+                          </span>
+                          2 beds
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/home_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          no garage
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bath_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1 bath
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/squareft_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1,587 sqft
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="cs_card_btns_wrapper">
+                      <div class="cs_card_price rounded-10">
+                        <h4 class="cs_card_price_for text-16 font-normal font-body mb-0">For Rent</h4>
+                        <h3 class="cs_card_price_value text-24 max-md:text-[20px] font-semibold font-body mb-0">$800 <small>/month</small></h3>
+                      </div>
+                      <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_btn flex items-center justify-center bg-accent rounded-7">
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Heart button" class="cs_heart_icon flex items-center justify-center bg-surface text-accent rounded-[50%] absolute"><i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button type="button" aria-label="Add to compare" title="Add to compare" class="cs_compare_btn flex items-center justify-center not-[.active]:not-hover:bg-surface rounded-[50%] absolute"><i class="fa-solid fa-code-compare"></i></button>
+                </div></div>
+          <div data-marker="6"><div class="cs_card cs_style_1 cs_type_2 bg-surface rounded-15 relative">
+                  <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_thumbnail rounded-20">
+                  <img src="assets/img/card_img_7.jpg" alt="Card Image">
+                  </a>
+                  <div class="cs_card_content ps-0 pe-0">
+                    <div class="cs_card_text not-grid-view:mb-16">
+                      <h3 class="cs_card_title text-28 max-xl:text-[24px] font-semibold font-body mb-10"><a href="property-details.html" aria-label="Click to visit property details">East Tower Apartment</a></h3>
+                      <p class="cs_card_subtitle text-14 mb-18">
+                        <i class="fa-solid fa-location-dot"></i>Jakarta, Indonesia
+                      </p>
+                      <ul class="cs_card_features_list list-none mb-0 ml-0 mr-0 p-0">
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bed_icon.svg" alt="" width="16" height="14">
+                          </span>
+                          2 beds
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/home_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          common garage
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bath_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1 bath
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/squareft_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1,256 sqft
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="cs_card_btns_wrapper">
+                      <div class="cs_card_price rounded-10">
+                        <h4 class="cs_card_price_for text-16 font-normal font-body mb-0">For Rent</h4>
+                        <h3 class="cs_card_price_value text-24 max-md:text-[20px] font-semibold font-body mb-0">$500 <small>/month</small></h3>
+                      </div>
+                      <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_btn flex items-center justify-center bg-accent rounded-7">
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Heart button" class="cs_heart_icon flex items-center justify-center bg-surface text-accent rounded-[50%] absolute"><i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button type="button" aria-label="Add to compare" title="Add to compare" class="cs_compare_btn flex items-center justify-center not-[.active]:not-hover:bg-surface rounded-[50%] absolute"><i class="fa-solid fa-code-compare"></i></button>
+                </div></div>
+          <div data-marker="7"><div class="cs_card cs_style_1 cs_type_2 bg-surface rounded-15 relative">
+                  <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_thumbnail rounded-20">
+                  <img src="assets/img/card_img_8.jpg" alt="Card Image">
+                  </a>
+                  <div class="cs_card_content ps-0 pe-0">
+                    <div class="cs_card_text not-grid-view:mb-16">
+                      <h3 class="cs_card_title text-28 max-xl:text-[24px] font-semibold font-body mb-10"><a href="property-details.html" aria-label="Click to visit property details">High Rise Apartment</a></h3>
+                      <p class="cs_card_subtitle text-14 mb-18">
+                        <i class="fa-solid fa-location-dot"></i>Johor Baru, Malaysia
+                      </p>
+                      <ul class="cs_card_features_list list-none mb-0 ml-0 mr-0 p-0">
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bed_icon.svg" alt="" width="16" height="14">
+                          </span>
+                          2 beds
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/home_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          common garage
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bath_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1 bath
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/squareft_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1,476 sqft
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="cs_card_btns_wrapper">
+                      <div class="cs_card_price rounded-10">
+                        <h4 class="cs_card_price_for text-16 font-normal font-body mb-0">For Rent</h4>
+                        <h3 class="cs_card_price_value text-24 max-md:text-[20px] font-semibold font-body mb-0">$600 <small>/month</small></h3>
+                      </div>
+                      <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_btn flex items-center justify-center bg-accent rounded-7">
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Heart button" class="cs_heart_icon flex items-center justify-center bg-surface text-accent rounded-[50%] absolute"><i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button type="button" aria-label="Add to compare" title="Add to compare" class="cs_compare_btn flex items-center justify-center not-[.active]:not-hover:bg-surface rounded-[50%] absolute"><i class="fa-solid fa-code-compare"></i></button>
+                </div></div>
+          <div data-marker="8"><div class="cs_card cs_style_1 cs_type_2 bg-surface rounded-15 relative">
+                  <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_thumbnail rounded-20">
+                  <img src="assets/img/card_img_9.jpg" alt="Card Image">
+                  </a>
+                  <div class="cs_card_content ps-0 pe-0">
+                    <div class="cs_card_text not-grid-view:mb-16">
+                      <h3 class="cs_card_title text-28 max-xl:text-[24px] font-semibold font-body mb-10"><a href="property-details.html" aria-label="Click to visit property details">Gilliard Office Building</a></h3>
+                      <p class="cs_card_subtitle text-14 mb-18">
+                        <i class="fa-solid fa-location-dot"></i>New York, USA
+                      </p>
+                      <ul class="cs_card_features_list list-none mb-0 ml-0 mr-0 p-0">
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bed_icon.svg" alt="" width="16" height="14">
+                          </span>
+                          0 bed
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/home_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1 garage
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bath_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          2 baths
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/squareft_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1,028 sqft
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="cs_card_btns_wrapper">
+                      <div class="cs_card_price rounded-10">
+                        <h4 class="cs_card_price_for text-16 font-normal font-body mb-0">For Rent</h4>
+                        <h3 class="cs_card_price_value text-24 max-md:text-[20px] font-semibold font-body mb-0">$900 <small>/month</small></h3>
+                      </div>
+                      <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_btn flex items-center justify-center bg-accent rounded-7">
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Heart button" class="cs_heart_icon flex items-center justify-center bg-surface text-accent rounded-[50%] absolute"><i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button type="button" aria-label="Add to compare" title="Add to compare" class="cs_compare_btn flex items-center justify-center not-[.active]:not-hover:bg-surface rounded-[50%] absolute"><i class="fa-solid fa-code-compare"></i></button>
+                </div></div>
+          <div data-marker="9"><div class="cs_card cs_style_1 cs_type_2 bg-surface rounded-15 relative">
+                  <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_thumbnail rounded-20">
+                  <img src="assets/img/card_img_10.jpg" alt="Card Image">
+                  </a>
+                  <div class="cs_card_content ps-0 pe-0">
+                    <div class="cs_card_text not-grid-view:mb-16">
+                      <h3 class="cs_card_title text-28 max-xl:text-[24px] font-semibold font-body mb-10"><a href="property-details.html" aria-label="Click to visit property details">Silica Townhouse</a></h3>
+                      <p class="cs_card_subtitle text-14 mb-18">
+                        <i class="fa-solid fa-location-dot"></i>London, England
+                      </p>
+                      <ul class="cs_card_features_list list-none mb-0 ml-0 mr-0 p-0">
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bed_icon.svg" alt="" width="16" height="14">
+                          </span>
+                          1 bed
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/home_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          no garage
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bath_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1 bath
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/squareft_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1,023 sqft
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="cs_card_btns_wrapper">
+                      <div class="cs_card_price rounded-10">
+                        <h4 class="cs_card_price_for text-16 font-normal font-body mb-0">For Rent</h4>
+                        <h3 class="cs_card_price_value text-24 max-md:text-[20px] font-semibold font-body mb-0">$500 <small>/month</small></h3>
+                      </div>
+                      <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_btn flex items-center justify-center bg-accent rounded-7">
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Heart button" class="cs_heart_icon flex items-center justify-center bg-surface text-accent rounded-[50%] absolute"><i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button type="button" aria-label="Add to compare" title="Add to compare" class="cs_compare_btn flex items-center justify-center not-[.active]:not-hover:bg-surface rounded-[50%] absolute"><i class="fa-solid fa-code-compare"></i></button>
+                </div></div>
+          <div data-marker="10"><div class="cs_card cs_style_1 cs_type_2 bg-surface rounded-15 relative">
+                  <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_thumbnail rounded-20">
+                  <img src="assets/img/card_img_11.jpg" alt="Card Image">
+                  </a>
+                  <div class="cs_card_content ps-0 pe-0">
+                    <div class="cs_card_text not-grid-view:mb-16">
+                      <h3 class="cs_card_title text-28 max-xl:text-[24px] font-semibold font-body mb-10"><a href="property-details.html" aria-label="Click to visit property details">Jackhammer Countryside House</a></h3>
+                      <p class="cs_card_subtitle text-14 mb-18">
+                        <i class="fa-solid fa-location-dot"></i>Capetown, South Africa
+                      </p>
+                      <ul class="cs_card_features_list list-none mb-0 ml-0 mr-0 p-0">
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bed_icon.svg" alt="" width="16" height="14">
+                          </span>
+                          3 beds
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/home_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1 garage
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bath_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          2 baths
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/squareft_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1,284 sqft
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="cs_card_btns_wrapper">
+                      <div class="cs_card_price rounded-10">
+                        <h4 class="cs_card_price_for text-16 font-normal font-body mb-0">For Rent</h4>
+                        <h3 class="cs_card_price_value text-24 max-md:text-[20px] font-semibold font-body mb-0">$1,100 <small>/month</small></h3>
+                      </div>
+                      <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_btn flex items-center justify-center bg-accent rounded-7">
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Heart button" class="cs_heart_icon flex items-center justify-center bg-surface text-accent rounded-[50%] absolute"><i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button type="button" aria-label="Add to compare" title="Add to compare" class="cs_compare_btn flex items-center justify-center not-[.active]:not-hover:bg-surface rounded-[50%] absolute"><i class="fa-solid fa-code-compare"></i></button>
+                </div></div>
+          <div data-marker="11"><div class="cs_card cs_style_1 cs_type_2 bg-surface rounded-15 relative">
+                  <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_thumbnail rounded-20">
+                  <img src="assets/img/card_img_12.jpg" alt="Card Image">
+                  </a>
+                  <div class="cs_card_content ps-0 pe-0">
+                    <div class="cs_card_text not-grid-view:mb-16">
+                      <h3 class="cs_card_title text-28 max-xl:text-[24px] font-semibold font-body mb-10"><a href="property-details.html" aria-label="Click to visit property details">Central City Apartment</a></h3>
+                      <p class="cs_card_subtitle text-14 mb-18">
+                        <i class="fa-solid fa-location-dot"></i>Shanghai, China
+                      </p>
+                      <ul class="cs_card_features_list list-none mb-0 ml-0 mr-0 p-0">
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bed_icon.svg" alt="" width="16" height="14">
+                          </span>
+                          2 beds
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/home_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          shared garage
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bath_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1 baths
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/squareft_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1,756 sqft
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="cs_card_btns_wrapper">
+                      <div class="cs_card_price rounded-10">
+                        <h4 class="cs_card_price_for text-16 font-normal font-body mb-0">For Rent</h4>
+                        <h3 class="cs_card_price_value text-24 max-md:text-[20px] font-semibold font-body mb-0">$650 <small>/month</small></h3>
+                      </div>
+                      <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_btn flex items-center justify-center bg-accent rounded-7">
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Heart button" class="cs_heart_icon flex items-center justify-center bg-surface text-accent rounded-[50%] absolute"><i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button type="button" aria-label="Add to compare" title="Add to compare" class="cs_compare_btn flex items-center justify-center not-[.active]:not-hover:bg-surface rounded-[50%] absolute"><i class="fa-solid fa-code-compare"></i></button>
+                </div></div>
+          <div data-marker="12"><div class="cs_card cs_style_1 cs_type_2 bg-surface rounded-15 relative">
+                  <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_thumbnail rounded-20">
+                  <img src="assets/img/card_img_22.jpg" alt="Card Image">
+                  </a>
+                  <div class="cs_card_content ps-0 pe-0">
+                    <div class="cs_card_text not-grid-view:mb-16">
+                      <h3 class="cs_card_title text-28 max-xl:text-[24px] font-semibold font-body mb-10"><a href="property-details.html" aria-label="Click to visit property details">Rainbow Family House</a></h3>
+                      <p class="cs_card_subtitle text-14 mb-18">
+                        <i class="fa-solid fa-location-dot"></i>Kansas, USA
+                      </p>
+                      <ul class="cs_card_features_list list-none mb-0 ml-0 mr-0 p-0">
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bed_icon.svg" alt="" width="16" height="14">
+                          </span>
+                          3 beds
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/home_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          no garage
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bath_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          2 baths
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/squareft_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1,582 sqft
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="cs_card_btns_wrapper">
+                      <div class="cs_card_price rounded-10">
+                        <h4 class="cs_card_price_for text-16 font-normal font-body mb-0">For Sale</h4>
+                        <h3 class="cs_card_price_value text-24 max-md:text-[20px] font-semibold font-body mb-0">$890,000</h3>
+                      </div>
+                      <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_btn flex items-center justify-center bg-accent rounded-7">
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Heart button" class="cs_heart_icon flex items-center justify-center bg-surface text-accent rounded-[50%] absolute"><i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button type="button" aria-label="Add to compare" title="Add to compare" class="cs_compare_btn flex items-center justify-center not-[.active]:not-hover:bg-surface rounded-[50%] absolute"><i class="fa-solid fa-code-compare"></i></button>
+                </div></div>
+          <div data-marker="13"><div class="cs_card cs_style_1 cs_type_2 bg-surface rounded-15 relative">
+                  <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_thumbnail rounded-20">
+                  <img src="assets/img/card_img_23.jpg" alt="Card Image">
+                  </a>
+                  <div class="cs_card_content ps-0 pe-0">
+                    <div class="cs_card_text not-grid-view:mb-16">
+                      <h3 class="cs_card_title text-28 max-xl:text-[24px] font-semibold font-body mb-10"><a href="property-details.html" aria-label="Click to visit property details">Woodcraft Workshop</a></h3>
+                      <p class="cs_card_subtitle text-14 mb-18">
+                        <i class="fa-solid fa-location-dot"></i>Jepara, Indonesia
+                      </p>
+                      <ul class="cs_card_features_list list-none mb-0 ml-0 mr-0 p-0">
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bed_icon.svg" alt="" width="16" height="14">
+                          </span>
+                          0 beds
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/home_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          no garage
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bath_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1 bath
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/squareft_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          1,020 sqft
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="cs_card_btns_wrapper">
+                      <div class="cs_card_price rounded-10">
+                        <h4 class="cs_card_price_for text-16 font-normal font-body mb-0">For Sale</h4>
+                        <h3 class="cs_card_price_value text-24 max-md:text-[20px] font-semibold font-body mb-0">$215,000</h3>
+                      </div>
+                      <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_btn flex items-center justify-center bg-accent rounded-7">
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Heart button" class="cs_heart_icon flex items-center justify-center bg-surface text-accent rounded-[50%] absolute"><i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button type="button" aria-label="Add to compare" title="Add to compare" class="cs_compare_btn flex items-center justify-center not-[.active]:not-hover:bg-surface rounded-[50%] absolute"><i class="fa-solid fa-code-compare"></i></button>
+                </div></div>
+          <div data-marker="14"><div class="cs_card cs_style_1 cs_type_2 bg-surface rounded-15 relative">
+                  <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_thumbnail rounded-20">
+                  <img src="assets/img/card_img_24.jpg" alt="Card Image">
+                  </a>
+                  <div class="cs_card_content ps-0 pe-0">
+                    <div class="cs_card_text not-grid-view:mb-16">
+                      <h3 class="cs_card_title text-28 max-xl:text-[24px] font-semibold font-body mb-10"><a href="property-details.html" aria-label="Click to visit property details">Garden Beach House</a></h3>
+                      <p class="cs_card_subtitle text-14 mb-18">
+                        <i class="fa-solid fa-location-dot"></i>Bali, Indonesia
+                      </p>
+                      <ul class="cs_card_features_list list-none mb-0 ml-0 mr-0 p-0">
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bed_icon.svg" alt="" width="16" height="14">
+                          </span>
+                          2 beds
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/home_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          no garage
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/bath_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          2 baths
+                        </li>
+                        <li>
+                          <span class="text-accent">
+                            <img src="assets/img/icons/squareft_icon.svg" alt="" width="15" height="15">
+                          </span>
+                          2,156 sqft
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="cs_card_btns_wrapper">
+                      <div class="cs_card_price rounded-10">
+                        <h4 class="cs_card_price_for text-16 font-normal font-body mb-0">For Sale</h4>
+                        <h3 class="cs_card_price_value text-24 max-md:text-[20px] font-semibold font-body mb-0">$486,000</h3>
+                      </div>
+                      <a href="property-details.html" aria-label="Click to visit property details" class="cs_card_btn flex items-center justify-center bg-accent rounded-7">
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      <span><i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Heart button" class="cs_heart_icon flex items-center justify-center bg-surface text-accent rounded-[50%] absolute"><i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button type="button" aria-label="Add to compare" title="Add to compare" class="cs_compare_btn flex items-center justify-center not-[.active]:not-hover:bg-surface rounded-[50%] absolute"><i class="fa-solid fa-code-compare"></i></button>
+                </div></div>
+        </div>
+        <div class="lg:h-50 max-lg:h-40"></div>
+        <ul class="cs_pagination_box" data-aos="fade-up" data-aos-delay="300">
+              <li>
+                <a href="#" aria-label="Pagination arrow left" class="cs_pagination_arrow cs_pagination_arrow_left flex items-center justify-center not-hover:text-accent">
+                  <svg width="11" height="20" viewBox="0 0 11 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M11 0.96476L11 19.0353C11 19.8904 9.96356 20.326 9.34818 19.7129L0.279353 10.6777C-0.0931162 10.3066 -0.0931163 9.69347 0.279353 9.32222L9.34818 0.286953C9.96356 -0.325993 11 0.109636 11 0.96476Z" fill="currentColor"/>
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a class="cs_pagination_item flex items-center justify-center active" href="#">1</a>
+              </li>
+              <li>
+                <a class="cs_pagination_item flex items-center justify-center" href="#">2</a>
+              </li>
+              <li>
+                <a class="cs_pagination_item flex items-center justify-center" href="#">3</a>
+              </li>
+              <li>
+                <span class="cs_pagination_item flex items-center justify-center">...</span>
+              </li>
+              <li>
+                <a class="cs_pagination_item flex items-center justify-center" href="#">14</a>
+              </li>
+              <li>
+                <a href="#" aria-label="Pagination arrow right" class="cs_pagination_arrow cs_pagination_arrow_right flex items-center justify-center not-hover:text-accent">
+                  <svg width="11" height="20" viewBox="0 0 11 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8.32057e-07 0.96476L4.21689e-08 19.0353C4.79022e-09 19.8904 1.03644 20.326 1.65182 19.7129L10.7206 10.6777C11.0931 10.3066 11.0931 9.69347 10.7206 9.32222L1.65182 0.286953C1.03644 -0.325993 8.69435e-07 0.109636 8.32057e-07 0.96476Z" fill="currentColor"/>
+                  </svg>
+                </a>
+              </li>
+            </ul>
+      </div>
+    </section>
+    <!-- End Half Map Section -->
+    <!-- Start Footer Section -->
+    <footer class="cs_footer cs_style_1 bg-dark text-gray">
+      <div class="container">
+        <div class="cs_footer_row">
+          <div class="cs_footer_col">
+            <div>
+              <div>
+                <h2 class="cs_footer_widget_title text-18 text-white font-semibold" data-aos="fade-down">Dreamwell Properties</h2>
+                <ul class="cs_footer_widget_address list-none m-0 p-0">
+                  <li><i class="fa-solid fa-location-dot"></i>Realtor Office Building 5F <br> 123 Anywhere St., Any City, 12345 Any State</li>
+                  <li><a href="tel:+444547800112" aria-label="Phone Link"><i class="fa-solid fa-phone"></i>+44 454 7800 112</a></li>
+                  <li><a href="mailto:infodesk@dreamwell.com" aria-label="Email Link"><i class="fa-solid fa-envelope"></i>infodesk@dreamwell.com</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="cs_footer_col">
+            <div>
+              <h2 class="cs_footer_widget_title text-18 text-white font-semibold">Quick Links</h2>
+              <ul class="cs_footer_widget_menu">
+                <li><a href="about.html" aria-label="Page Link">About Us</a></li>
+                <li><a href="terms.html" aria-label="Page Link">Terms & Conditions</a></li>
+                <li><a href="faq.html" aria-label="Page Link">FAQ & Guide</a></li>
+                <li><a href="agents.html" aria-label="Page Link">Our Agents</a></li>
+                <li><a href="blog.html" aria-label="Page Link">Blog</a></li>
+                <li><a href="contact.html" aria-label="Page Link">Contact</a></li>
+                <li><a href="privacy.html" aria-label="Page Link">Privacy Policy</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="cs_footer_col">
+            <div>
+              <h2 class="cs_footer_widget_title text-18 text-white font-semibold">Discover</h2>
+              <ul class="cs_footer_widget_menu">
+                <li>Asia</li>
+                <li>Africa</li>
+                <li>America</li>
+                <li>Australia</li>
+                <li>Europe</li>
+              </ul>
+            </div>
+          </div>
+          <div class="cs_footer_col">
+            <div class="cs_style_1">
+              <h2 class="cs_newsletter_title text-24 max-md:text-[20px] font-semibold text-white mb-53 max-lg:mb-30" data-aos="fade-down">Get the latest information about properties from Dreamwell</h2>
+              <form action="#" class="cs_newsletter_form rounded-10" data-aos="fade-up">
+                <input type="email" name="email" class="cs_newsletter_input rounded-7" placeholder="Enter your email here" autocomplete="email">
+                <button type="submit" aria-label="Subscribe Button" class="cs_btn cs_style_1 not-hover:bg-accent not-hover:text-white font-medium rounded-7">
+                <span class="cs_btn_text">Subscribe</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="container">
+          <div class="cs_footer_bottom_in">
+            <div class="cs_socials_wrapper">
+              <h3 class="text-16 text-white font-normal mb-0">Follow Us</h3>
+              <div class="cs_social_btns cs_style_1">
+                <a href="#" aria-label="Social button" class="flex items-center justify-center rounded-[50%] not-hover:bg-gray">
+                <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="#" aria-label="Social button" class="flex items-center justify-center rounded-[50%] not-hover:bg-gray">
+                <i class="fa-brands fa-youtube"></i>
+                </a>
+                <a href="#" aria-label="Social button" class="flex items-center justify-center rounded-[50%] not-hover:bg-gray">
+                <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="#" aria-label="Social button" class="flex items-center justify-center rounded-[50%] not-hover:bg-gray">
+                <i class="fa-brands fa-twitter"></i>
+                </a>
+                <a href="#" aria-label="Social button" class="flex items-center justify-center rounded-[50%] not-hover:bg-gray">
+                <i class="fa-brands fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+            <ul class="cs_footer_widget_menu">
+              <li><a href="privacy.html" aria-label="Privacy & Policy">Privacy Policy</a></li>
+              <li><a href="terms.html" aria-label="Terms & Condition">Term & Conditions</a></li>
+              <li><a href="privacy.html#cookies" aria-label="Cookies & Policy">Cookies Policy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- End Footer Section -->
+    <!-- Start Scroll To Top Button -->
+    <button type="button" class="cs_scrolltop_btn not-print:flex items-center justify-center rounded-[50%] text-accent">
+      <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 15 15">
+        <path fill="currentColor" fill-rule="evenodd" d="M7.146 2.146a.5.5 0 0 1 .708 0l4 4a.5.5 0 0 1-.708.708L8 3.707V12.5a.5.5 0 0 1-1 0V3.707L3.854 6.854a.5.5 0 1 1-.708-.708z" clip-rule="evenodd"/>
+      </svg>
+    </button>
+    <!-- End Scroll To Top Button -->
+    <!-- Script -->
+    <!-- Map data (read by main.js via the map element's data-source) -->
+    <script type="application/json" id="half_map_data">[{"lat":40.7831,"lng":-73.9712,"price":"$1,900/mo","title":"Beach View Villa","img":"assets/img/card_img_1.jpg","url":"property-details.html","meta":"3 beds · 2 baths · 1,235 sqft"},{"lat":40.7614,"lng":-73.9776,"price":"$1,500/mo","title":"Shangri la New Apartment Unit","img":"assets/img/card_img_2.jpg","url":"property-details.html","meta":"2 beds · 1 bath · 1,050 sqft"},{"lat":40.7411,"lng":-73.9897,"price":"$985k","title":"Single Family Ranch House","img":"assets/img/card_img_3.jpg","url":"property-details.html","meta":"3 beds · 2 baths · 1,567 sqft"},{"lat":40.7265,"lng":-73.9815,"price":"$653k","title":"Northern Apartment","img":"assets/img/card_img_4.jpg","url":"property-details.html","meta":"2 beds · 1 1/2 bath · 1,257 sqft"},{"lat":40.7081,"lng":-74.0113,"price":"$1,000/mo","title":"The Cowboy Country House","img":"assets/img/card_img_21.jpg","url":"property-details.html","meta":"3 beds · 2 baths · 1,890 sqft"},{"lat":40.6928,"lng":-73.9903,"price":"$800/mo","title":"Blue Seagull Beach House","img":"assets/img/card_img_6.jpg","url":"property-details.html","meta":"2 beds · 1 bath · 1,587 sqft"},{"lat":40.6782,"lng":-73.9442,"price":"$500/mo","title":"East Tower Apartment","img":"assets/img/card_img_7.jpg","url":"property-details.html","meta":"2 beds · 1 bath · 1,256 sqft"},{"lat":40.7178,"lng":-73.9577,"price":"$600/mo","title":"High Rise Apartment","img":"assets/img/card_img_8.jpg","url":"property-details.html","meta":"2 beds · 1 bath · 1,476 sqft"},{"lat":40.7447,"lng":-73.9485,"price":"$900/mo","title":"Gilliard Office Building","img":"assets/img/card_img_9.jpg","url":"property-details.html","meta":"0 bed · 2 baths · 1,028 sqft"},{"lat":40.8075,"lng":-73.9465,"price":"$500/mo","title":"Silica Townhouse","img":"assets/img/card_img_10.jpg","url":"property-details.html","meta":"1 bed · 1 bath · 1,023 sqft"},{"lat":40.7505,"lng":-73.9934,"price":"$1,100/mo","title":"Jackhammer Countryside House","img":"assets/img/card_img_11.jpg","url":"property-details.html","meta":"3 beds · 2 baths · 1,284 sqft"},{"lat":40.7306,"lng":-74.0027,"price":"$650/mo","title":"Central City Apartment","img":"assets/img/card_img_12.jpg","url":"property-details.html","meta":"2 beds · 1 baths · 1,756 sqft"},{"lat":40.665,"lng":-73.969,"price":"$890k","title":"Rainbow Family House","img":"assets/img/card_img_22.jpg","url":"property-details.html","meta":"3 beds · 2 baths · 1,582 sqft"},{"lat":40.758,"lng":-73.923,"price":"$215k","title":"Woodcraft Workshop","img":"assets/img/card_img_23.jpg","url":"property-details.html","meta":"0 beds · 1 bath · 1,020 sqft"},{"lat":40.7,"lng":-73.93,"price":"$486k","title":"Garden Beach House","img":"assets/img/card_img_24.jpg","url":"property-details.html","meta":"2 beds · 2 baths · 2,156 sqft"}]</script>
+    <script src="assets/js/tom-select.min.js"></script>
+    <script src="assets/js/lenis.min.js"></script>
+    <script src="assets/js/aos.min.js"></script>
+    <script src="assets/js/leaflet.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

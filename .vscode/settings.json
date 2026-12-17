@@ -1,0 +1,25 @@
+{
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "liveServer.settings.port": 5501,
+
+  // input.css in Tailwind CSS language mode (knows @theme, @source, @custom-variant, @apply)
+  "files.associations": {
+    "**/src/input.css": "tailwindcss"
+  },
+
+  // landing/ and documentation/ use their own plain CSS, outside the Tailwind build.
+  // The first four are the defaults.
+  "tailwindCSS.files.exclude": [
+    "**/.git/**",
+    "**/node_modules/**",
+    "**/.hg/**",
+    "**/.svn/**",
+    "**/landing/**",
+    "**/documentation/**",
+    "**/live/**"
+  ],
+
+  // `container` is blocklisted on purpose (input.css: @source not inline("container")): the template's
+  // own .container lives in the components layer so header/hero components can override it.
+  "tailwindCSS.lint.usedBlocklistedClass": "ignore"
+}
